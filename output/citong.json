@@ -4,7 +4,7 @@
     {
       "name": "live",
       "type": 0,
-      "url": "http://mg.cttv.vip/migu.php",
+      "url": "http://1.94.31.214/live/live9/dgtv.txt",
       "epg": "http://san.qquu.bid:5678/index.php/?ch={name}&date={date}",
       "logo": "https://www.cttv.vip/ys/images/{name}.png"
     }
