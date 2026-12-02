@@ -256,3 +256,8 @@ REPO=jovian-zhibai/tvbox-sync-config python scripts/update.py
 ## 十、免责声明
 
 本项目仅用于学习、测试与个人使用；聚合的接口资源来自互联网公开分享，版权归原作者所有。若涉及侵权，请联系删除相应内容。
+
+---
+
+> **权利声明**：本仓库不存储、不转码、不代理任何影视内容，仅汇总互联网上公开分享的接口地址，所有内容版权归原作者所有。
+> 如权利人认为相关条目侵犯其合法权益，请在 [Issues](https://github.com/jovian-zhibai/tvbox-sync-config/issues) 提交说明，我们会在 24 小时内移除对应条目。
