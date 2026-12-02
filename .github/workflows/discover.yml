@@ -1,12 +1,12 @@
 name: Discover New Sources
 
 # 源发现：从公开聚合页抓地址 → 候选池 → 连续两轮通过才晋升。
-# 每周跑一次就够 —— 新的 TVBox 配置源不是每天冒出来的，
+# 每天跑一次就够 —— 新的 TVBox 配置源不是每天冒出来的，
 # 跑太勤只会重复探测同一批地址。
 "on":
   schedule:
-    # 每周一 03:00 UTC（北京 11:00）
-    - cron: "0 3 * * 1"
+    # 每天 03:00 UTC（北京 11:00）
+    - cron: "0 3 * * *"
   workflow_dispatch:
     inputs:
       no_promote:
