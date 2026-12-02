@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02 20:04:18",
+  "updated_at": "2026-12-02 23:39:24",
   "repo": "jovian-zhibai/tvbox-sync-config",
   "sources": [
     {
@@ -13,7 +13,7 @@
       "id": "wangerxiao",
       "name": "王二小",
       "ok": true,
-      "used_url": "https://d.kstore.dev/download/9280/wex.json",
+      "used_url": "https://9280.kstore.vip/newwex.json",
       "error": null
     },
     {
@@ -90,8 +90,9 @@
       "id": "tmoom_xh",
       "name": "tmoom xh",
       "ok": true,
-      "used_url": "https://raw.githubusercontent.com/tmoom/xh/main/t.json",
-      "error": null
+      "used_url": "(缓存)",
+      "error": "HTTPSConnectionPool(host='raw.githubusercontent.com', port=443): Read timed out. (read timeout=15)",
+      "cached": true
     },
     {
       "id": "fish",
@@ -104,8 +105,9 @@
       "id": "jigedos",
       "name": "jigedos",
       "ok": true,
-      "used_url": "https://raw.githubusercontent.com/jigedos/1024/master/jsm.json",
-      "error": null
+      "used_url": "(缓存)",
+      "error": "HTTPSConnectionPool(host='raw.githubusercontent.com', port=443): Read timed out. (read timeout=15)",
+      "cached": true
     },
     {
       "id": "jundie_yosakoi",

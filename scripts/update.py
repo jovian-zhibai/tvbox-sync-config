@@ -164,6 +164,73 @@ def absolutize_spider(data: dict, source_url: str) -> dict:
     return data
 
 
+# 2026-12-02 实测（直连，无代理）：
+#   ✅ gh-proxy.com / ghproxy.net / gh-proxy.org / down.nigx.cn
+#   ❌ git.yylx.win / ghps.cc / github.moeyy.xyz / gh.jasonzeng.dev / ghproxy.cn
+#   ❌ 裸 raw.githubusercontent.com（国内基本打不开）
+LIVE_GH_MIRRORS = ("gh-proxy.com", "ghproxy.net", "gh-proxy.org", "down.nigx.cn")
+LIVE_GH_MIRROR = "https://gh-proxy.com/"
+GH_HOST = "raw.githubusercontent.com"
+
+
+def normalize_asset_mirror(url):
+    """把站点 api/ext/jar、parses 里的 GitHub 资源统一换到实测可用的镜像。
+
+    用户侧是播放器现拉这些地址：镜像挂了或直连 hits 不到，对应站点就播不了。
+    所以这里用白名单——只有实测 200 的镜像前缀才保留，其余一律重写成 gh-proxy.com。
+    spider 不走这里，见 absolutize_spider 的说明（那里刻意还原成直连）。
+    """
+    if not isinstance(url, str) or GH_HOST not in url:
+        return url
+    head, _, tail = url.partition(GH_HOST)
+    if any(ok in head for ok in LIVE_GH_MIRRORS):
+        return url
+    rest = tail.lstrip("/")
+    return LIVE_GH_MIRROR + "https://" + GH_HOST + "/" + rest
+
+
+def audit_mirrors(data) -> list:
+    """返回仍指向非白名单 GitHub 镜像的地址，用于收盘前自检。"""
+    bad = []
+
+    def walk(o, path=""):
+        if isinstance(o, dict):
+            for k, v in o.items():
+                walk(v, f"{path}.{k}")
+        elif isinstance(o, list):
+            for i, v in enumerate(o):
+                walk(v, f"{path}[{i}]")
+        elif isinstance(o, str) and GH_HOST in o:
+            head = o.partition(GH_HOST)[0]
+            if not any(ok in head for ok in LIVE_GH_MIRRORS):
+                bad.append((path, o[:80]))
+
+    walk(data)
+    return bad
+
+
+def normalize_config_assets(data):
+    """对单个源配置里的站点/解析地址做镜像归一化（就地修改并返回）。"""
+    if not isinstance(data, dict):
+        return data
+    for s in data.get("sites") or []:
+        if isinstance(s, dict):
+            for f in ("api", "ext", "jar"):
+                if f in s:
+                    s[f] = normalize_asset_mirror(s[f])
+    for p in data.get("parses") or []:
+        if isinstance(p, dict) and "url" in p:
+            p["url"] = normalize_asset_mirror(p["url"])
+    for lv in data.get("lives") or []:
+        if isinstance(lv, dict) and "url" in lv:
+            lv["url"] = normalize_asset_mirror(lv["url"])
+    # 多仓订阅格式：{"urls":[{"name":..,"url":..}]}，子仓地址同样要过一遍
+    for u in data.get("urls") or []:
+        if isinstance(u, dict) and "url" in u:
+            u["url"] = normalize_asset_mirror(u["url"])
+    return data
+
+
 def is_valid_tvbox_config(data) -> bool:
     """粗略校验：返回内容是否像 TVBox/影视仓 配置（单仓或多仓订阅）。"""
     if not isinstance(data, dict):
@@ -285,14 +352,20 @@ def merge_configs(fetched):
             if new_key in seen_keys:
                 continue
             seen_keys.add(new_key)
+            s = dict(s)
             if new_key != key:
-                s = dict(s)
                 s["key"] = new_key
+            for _f in ("api", "ext", "jar"):
+                if _f in s:
+                    s[_f] = normalize_asset_mirror(s[_f])
             sites.append(s)
     merged["sites"] = sites
 
     for field in ("lives", "parses", "doh", "rules", "flags", "exts"):
         merged[field] = _merge_list(fetched, field)
+    for p in merged.get("parses") or []:
+        if isinstance(p, dict) and "url" in p:
+            p["url"] = normalize_asset_mirror(p["url"])
 
     return merged
 
@@ -403,7 +476,7 @@ def main() -> int:
                 data = absolutize_spider(data, url)
                 out_path = os.path.join(OUTPUT_DIR, f"{sid}.json")
                 with open(out_path, "w", encoding="utf-8") as f:
-                    json.dump(data, f, ensure_ascii=False, indent=2)
+                    json.dump(normalize_config_assets(data), f, ensure_ascii=False, indent=2)
                 entry["ok"] = True
                 entry["used_url"] = url
                 entry["error"] = None

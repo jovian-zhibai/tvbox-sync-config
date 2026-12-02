@@ -1,5 +1,5 @@
 {
-  "description": "影视仓 / TVBox 配置源（精选 20 个，品牌源优先）。品牌源（肥猫、王二小、老刘备、小马、4K小盒子、小盒子单仓、刺桐娱乐）固定优先保留，其余按站点数/直播数/多仓子源数综合评分补足；由 scripts/health.py 自动维护 enabled 状态。",
+  "description": "影视仓 / TVBox 配置源（精选 20 个，品牌源优先）。品牌源（肥猫、王二小、老刘备、小马、饭太硬、小盒子单仓、刺桐娱乐）固定优先保留，其余按站点数/直播数/多仓子源数综合评分补足；由 scripts/health.py 自动维护 enabled 状态。",
   "update_interval_hours": 12,
   "max_sources": 20,
   "sources": [
