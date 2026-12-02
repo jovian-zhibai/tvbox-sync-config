@@ -3,7 +3,7 @@
 ![配置状态](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fjovian-zhibai%2Ftvbox-sync-config%2Fmain%2Foutput%2Fshield.json)
 ![更新频率](https://img.shields.io/badge/%E6%9B%B4%E6%96%B0-%E6%AF%8F%E5%A4%A9%202%20%E6%AC%A1-blue)
 
-聚合精选的 **20 个**影视仓 / TVBox 配置源（含高天流云、老刘备、yydf、ttkx、小马、王二小等单仓，以及拾光、小盒子、挺好等多仓），通过 **GitHub Actions 定时自动更新**，并把结果直接提交回本仓库，供影视仓、TVBox、OK影视等软件随时拉取最新接口。
+聚合精选的 **20 个**影视仓 / TVBox 配置源（含高天流云、老刘备、ttkx、小马、王二小等单仓，以及拾光、小盒子、挺好等多仓），通过 **GitHub Actions 定时自动更新**，并把结果直接提交回本仓库，供影视仓、TVBox、OK影视等软件随时拉取最新接口。
 
 **只保留最优 20 个源**：从 600+ 个公开地址里累计探测三轮，按"站点数 + 直播数 + 多仓子源数"综合评分，再做内容去重（同一份配置的不同镜像只留一个），取评分最高的 20 个。当前这 20 个源合计约 1900 个站点、200 个多仓子源，全部实测可用。
 
@@ -82,7 +82,7 @@ tvbox-sync-config/
 | 自定义域名 | <https://tvbox.souljian.cn/> |
 | GitHub 默认地址 | <https://jovian-zhibai.github.io/tvbox-sync-config/> |
 
-> 页面本身只做展示，**App 里订阅请用下面 `raw.githubusercontent.com` 的地址** ——
+> 页面本身只做展示，**App 里订阅优先用 `tvbox.souljian.cn` 的地址**（Pages 分发，国内可直连）；`raw.githubusercontent.com` 那组留作备用 ——
 > raw 地址返回纯 JSON，Pages 返回的是网页。
 
 ### 自定义域名配置（一次性）
@@ -105,8 +105,8 @@ tvbox-sync-config/
 
 | 类型 | 地址 | 说明 |
 | --- | --- | --- |
-| **多仓订阅（推荐）** | `https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/多仓订阅.json` | App 内可在各源之间切换（20 源全覆盖） |
-| **单仓聚合** | `https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/单仓聚合.json` | 所有源站点合并成一个，无需切换 |
+| **多仓订阅（推荐）** | `https://tvbox.souljian.cn/output/multi.json` | 电视端直接粘贴即可；App 内可在 20 源之间切换 |
+| **单仓聚合** | `https://tvbox.souljian.cn/output/all.json` | 所有源合并成一个，无需切换；同样走 Pages，国内可直连 |
 | 单仓 · 肥猫 🏷️ | `https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/feimao.json` | 3 个地址互为备用 |
 | 单仓 · 王二小 🏷️ | `https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/wangerxiao.json` | 2 个地址互为备用 |
 | 单仓 · 老刘备 🏷️ | `https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/laoliubei.json` | 3 个地址互为备用 |
@@ -114,7 +114,6 @@ tvbox-sync-config/
 | 单仓 · 小盒子单仓 🏷️ | `https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/xiaohezi.json` |  |
 | 单仓 · 刺桐娱乐 🏷️ | `https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/citong.json` |  |
 | 单仓 · 高天流云 | `https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/gao_js.json` | 2 个地址互为备用 |
-| 单仓 · yydf 单仓 | `https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/yydf.json` |  |
 | 单仓 · 拾光多仓 | `https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/shiguang.json` | 2 个地址互为备用 |
 | 单仓 · 挺好多仓 | `https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/tinghao.json` |  |
 | 单仓 · 小盒子多仓 | `https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/xh2_t3.json` |  |
@@ -128,7 +127,7 @@ tvbox-sync-config/
 | 单仓 · 何诚茶锈 | `https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/hccx.json` |  |
 | 单仓 · noimank | `https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/noimank.json` |  |
 
-> 多仓订阅与单仓文件里的地址由脚本根据 `GITHUB_REPOSITORY` 环境变量自动生成。若国内直连 raw.githubusercontent.com 慢，可套一层 `ghproxy` / `gh-proxy` 等加速前缀。
+> 多仓订阅与单仓文件里的地址由脚本根据 `GITHUB_REPOSITORY` 环境变量自动生成。脚本会把站点 `api`/`ext`/`jar` 和 `lives` 里的 GitHub 地址统一换到实测可用的镜像（白名单：gh-proxy.com / ghproxy.net / gh-proxy.org / down.nigx.cn），失效镜像会被自动改写。
 
 ## 五、自动化机制
 
