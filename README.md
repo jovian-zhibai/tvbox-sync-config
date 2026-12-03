@@ -5,7 +5,7 @@
 
 聚合精选的 **20 个**影视仓 / TVBox 配置源（含高天流云、老刘备、ttkx、小马、王二小等单仓，以及拾光、小盒子、挺好等多仓），通过 **GitHub Actions 定时自动更新**，并把结果直接提交回本仓库，供影视仓、TVBox、OK影视等软件随时拉取最新接口。
 
-**只保留最优 20 个源**：从 600+ 个公开地址里累计探测三轮，按"站点数 + 直播数 + 多仓子源数"综合评分，再做内容去重（同一份配置的不同镜像只留一个），取评分最高的 20 个。当前这 20 个源合计约 1900 个站点、200 个多仓子源，全部实测可用。
+**只保留最优 20 个源**：从公开聚合页抓到的候选地址里，按"站点数 + 直播数 + 多仓子源数"综合评分，再做内容去重（同一份配置的不同镜像只留一个），取评分最高的 20 个。当前这 20 个源合计 1631 个站点、20 个多仓子源，全部实测可用（数字随上游变动，以 `output/status.json` 为准）。
 
 ### 源的选择规则
 
@@ -53,7 +53,7 @@ tvbox-sync-config/
 ├── .github/workflows/
 │   ├── update.yml                 # 每 12 小时抓取并产出订阅（02:00 / 14:00 UTC）
 │   ├── health.yml                 # 每小时探测源健康度，坏源自动下线、恢复自动上线
-│   └── discover.yml               # 每周一从公开聚合页发现新源，连续两轮通过才晋升
+│   └── discover.yml               # 每天从公开聚合页发现新源，连续两轮通过才晋升
 ├── config/
 │   ├── sources.json               # 正式源列表（20 个，主地址 + 备用地址）
 │   ├── health.json                # 健康检查历史（连续失败/成功次数、最近错误）
@@ -79,25 +79,11 @@ tvbox-sync-config/
 
 | 入口 | 地址 |
 | --- | --- |
-| 自定义域名 | <https://tvbox.souljian.cn/> |
+| Pages 域名（推荐） | <https://tvbox.souljian.cn/> |
 | GitHub 默认地址 | <https://jovian-zhibai.github.io/tvbox-sync-config/> |
 
 > 页面本身只做展示，**App 里订阅优先用 `tvbox.souljian.cn` 的地址**（Pages 分发，国内可直连）；`raw.githubusercontent.com` 那组留作备用 ——
 > raw 地址返回纯 JSON，Pages 返回的是网页。
-
-### 自定义域名配置（一次性）
-
-`CNAME` 文件已写好 `tvbox.souljian.cn`，还需在 DNS 服务商（腾讯云 DNSPod）加一条记录：
-
-| 主机记录 | 类型 | 值 |
-| --- | --- | --- |
-| `tvbox` | CNAME | `jovian-zhibai.github.io` |
-
-> ⚠️ **不要用 `tv.souljian.cn`** —— 那个子域名已被 LibreTV（Vercel）占用。
-> 根域 `souljian.cn` 也指向 Vercel，同样不要动。
->
-> 如果 GitHub 提示需要验证域名所有权，按提示在 DNS 加一条
-> `_github-pages-challenge-jovian-zhibai` 的 TXT 记录即可。
 
 ## 四、在影视仓 / TVBox 中使用
 
@@ -111,6 +97,7 @@ tvbox-sync-config/
 | 单仓 · 王二小 🏷️ | `https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/wangerxiao.json` | 2 个地址互为备用 |
 | 单仓 · 老刘备 🏷️ | `https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/laoliubei.json` | 3 个地址互为备用 |
 | 单仓 · 小马 🏷️ | `https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/xiaoma.json` |  |
+| 单仓 · 饭太硬 🏷️ | `https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/fantaiying.json` | 2 个地址互为备用 |
 | 单仓 · 小盒子单仓 🏷️ | `https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/xiaohezi.json` |  |
 | 单仓 · 刺桐娱乐 🏷️ | `https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/citong.json` |  |
 | 单仓 · 高天流云 | `https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/gao_js.json` | 2 个地址互为备用 |
@@ -120,9 +107,9 @@ tvbox-sync-config/
 | 单仓 · ttkx | `https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/ttkx.json` |  |
 | 单仓 · tmoom xh | `https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/tmoom_xh.json` |  |
 | 单仓 · 小鱼 | `https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/fish.json` |  |
-| 单仓 · 我的九阳影视 | `https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/wdjyys.json` |  |
+| 单仓 · jigedos | `https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/jigedos.json` |  |
+| 单仓 · jundie | `https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/jundie_yosakoi.json` |  |
 | 单仓 · 极简单仓 | `https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/tvbox443.json` |  |
-| 单仓 · 萌主影视仓 | `https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/mengzhu_ysc.json` |  |
 | 单仓 · mdxgh | `https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/mdxgh.json` |  |
 | 单仓 · 何诚茶锈 | `https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/hccx.json` |  |
 | 单仓 · noimank | `https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/noimank.json` |  |
@@ -138,7 +125,7 @@ tvbox-sync-config/
 | --- | --- | --- |
 | `update.yml` | 每 12 小时（02:00 / 14:00 UTC，即北京 10:00 / 22:00） | 抓取 20 个源，产出订阅文件，刷新状态表与徽章 |
 | `health.yml` | 每小时 | 探测每个源的存活与站点数，连续失败自动下线，恢复后自动上线 |
-| `discover.yml` | 每周一 03:00 UTC | 从公开聚合页发现新地址，连续两轮通过才晋升进正式列表 |
+| `discover.yml` | 每天 03:00 UTC（北京 11:00） | 从公开聚合页发现新地址，连续两轮通过才晋升；死源最多 1 天就被更高分的顶上 |
 
 ### 坏源怎么被自动去掉
 
@@ -151,7 +138,7 @@ tvbox-sync-config/
 
 ### 好源怎么被自动加入
 
-`discover.py` 从几个公开聚合页抓取配置地址，过滤后丢进 `config/candidates.json` 候选池：
+`discover.py` 每天从 4 个公开聚合页抓取配置地址，过滤后丢进 `config/candidates.json` 候选池：
 
 - **必须连续 2 轮探测通过**才晋升 —— 一次抽查通过不算，避免抓到临时可用的地址
 - 单仓源站点数要 ≥ 20
@@ -246,9 +233,9 @@ REPO=jovian-zhibai/tvbox-sync-config python scripts/update.py
 三个工作流共用 `concurrency: tvbox-config-write`，同一时刻只跑一个，不会互相覆盖。
 
 **为什么只有 20 个源？**
-源不是越多越好。每多一个源就多一份失效风险和一次请求开销，而 TVBox 里真正被使用的通常只有前几个。20 个已经覆盖约 1900 个站点。
+源不是越多越好。每多一个源就多一份失效风险和一次请求开销，而 TVBox 里真正被使用的通常只有前几个。20 个已经覆盖 1631 个站点。
 
-淘汰的源没有丢，都在 `config/reserve.json` 里（19 个，含饭太硬、讴歌这两个暂时失效的品牌源）。想换回某个源时，把它整项复制到 `config/sources.json` 即可。
+被淘汰的源会写进 `config/reserve.json`（当前为空，20 个源都在线）。想换回某个源时，把它整项复制到 `config/sources.json` 即可。
 
 **想加自己的源？**
 在 `config/sources.json` 里加一项即可，但注意总数上限是 20 —— 超出时 `discover.py` 只会淘汰机器人自己加的源，你手写的不会被删。
