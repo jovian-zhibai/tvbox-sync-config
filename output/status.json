@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 08:27:31",
+  "updated_at": "2026-12-09 21:56:25",
   "repo": "jovian-zhibai/tvbox-sync-config",
   "sources": [
     {
@@ -97,8 +97,9 @@
       "id": "fish",
       "name": "小鱼",
       "ok": true,
-      "used_url": "https://6800.kstore.vip/fish.json",
-      "error": null
+      "used_url": "(缓存)",
+      "error": "401 Client Error:  for url: https://6800.kstore.vip/fish.json",
+      "cached": true
     },
     {
       "id": "jigedos",
