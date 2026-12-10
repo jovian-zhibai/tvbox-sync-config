@@ -169,7 +169,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "./js/短剧网.js"
+      "ext": "https://gitlab.com/noimank/tvbox/-/raw/main/js/短剧网.js"
     },
     {
       "key": "csp_AppYsV2_3",
@@ -335,7 +335,7 @@
       "type": 3,
       "api": "csp_Live2Vod",
       "searchable": 0,
-      "ext": "./conf/live.json"
+      "ext": "https://gitlab.com/noimank/tvbox/-/raw/main/conf/live.json"
     },
     {
       "key": "csp_Yj1211",
@@ -480,7 +480,7 @@
       "api": "csp_AList",
       "searchable": 1,
       "changeable": 0,
-      "ext": "./conf/alist.json"
+      "ext": "https://gitlab.com/noimank/tvbox/-/raw/main/conf/alist.json"
     },
     {
       "key": "csp_zhibo_douyu",

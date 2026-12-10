@@ -145,7 +145,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "jar": "./libs/duo.jar;md5;5C5116C70E15343433C8480C3B448408",
+      "jar": "https://jihulab.com/mdxgh/mdxgh/-/raw/main/libs/duo.jar;md5;5C5116C70E15343433C8480C3B448408",
       "ext": "https://jihulab.com/mdxgh/mdxgh/-/raw/main/libs/奇优影院.json"
     },
     {
@@ -242,7 +242,7 @@
       "searchable": 0,
       "quickSearch": 1,
       "filterable": 1,
-      "jar": "./libs/duo.jar;md5;5C5116C70E15343433C8480C3B448408",
+      "jar": "https://jihulab.com/mdxgh/mdxgh/-/raw/main/libs/duo.jar;md5;5C5116C70E15343433C8480C3B448408",
       "ext": "https://jihulab.com/mdxgh/mdxgh/-/raw/main/libs/蘑菇.json"
     },
     {
@@ -253,7 +253,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "jar": "./libs/duo.jar;md5;5C5116C70E15343433C8480C3B448408",
+      "jar": "https://jihulab.com/mdxgh/mdxgh/-/raw/main/libs/duo.jar;md5;5C5116C70E15343433C8480C3B448408",
       "ext": "https://jihulab.com/mdxgh/mdxgh/-/raw/main/libs/星辰影视.json"
     },
     {
@@ -264,7 +264,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "jar": "./libs/duo.jar;md5;5C5116C70E15343433C8480C3B448408",
+      "jar": "https://jihulab.com/mdxgh/mdxgh/-/raw/main/libs/duo.jar;md5;5C5116C70E15343433C8480C3B448408",
       "ext": "https://jihulab.com/mdxgh/mdxgh/-/raw/main/libs/98影视.json"
     },
     {
@@ -275,7 +275,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "jar": "./libs/duo.jar;md5;5C5116C70E15343433C8480C3B448408",
+      "jar": "https://jihulab.com/mdxgh/mdxgh/-/raw/main/libs/duo.jar;md5;5C5116C70E15343433C8480C3B448408",
       "ext": "https://jihulab.com/mdxgh/mdxgh/-/raw/main/libs/free.json"
     },
     {
@@ -286,7 +286,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "jar": "./libs/duo.jar;md5;5C5116C70E15343433C8480C3B448408"
+      "jar": "https://jihulab.com/mdxgh/mdxgh/-/raw/main/libs/duo.jar;md5;5C5116C70E15343433C8480C3B448408"
     },
     {
       "key": "csp_MeiJu69",
@@ -306,7 +306,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "jar": "./libs/duo.jar;md5;5C5116C70E15343433C8480C3B448408",
+      "jar": "https://jihulab.com/mdxgh/mdxgh/-/raw/main/libs/duo.jar;md5;5C5116C70E15343433C8480C3B448408",
       "ext": "https://jihulab.com/mdxgh/mdxgh/-/raw/main/libs/胖虎.json"
     },
     {
@@ -405,7 +405,7 @@
       "api": "csp_WoGG",
       "searchable": 1,
       "changeable": 0,
-      "jar": "./libs/duo.jar;md5;5C5116C70E15343433C8480C3B448408",
+      "jar": "https://jihulab.com/mdxgh/mdxgh/-/raw/main/libs/duo.jar;md5;5C5116C70E15343433C8480C3B448408",
       "ext": "http://127.0.0.1:9978/file/tvbox/token.txt+4k|fhd|auto"
     },
     {
@@ -416,7 +416,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0,
-      "jar": "./libs/duo.jar;md5;5C5116C70E15343433C8480C3B448408",
+      "jar": "https://jihulab.com/mdxgh/mdxgh/-/raw/main/libs/duo.jar;md5;5C5116C70E15343433C8480C3B448408",
       "ext": "http://127.0.0.1:9978/file/tvbox/token.txt+4k|fhd|auto"
     },
     {
@@ -427,7 +427,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0,
-      "jar": "./libs/duo.jar;md5;5C5116C70E15343433C8480C3B448408",
+      "jar": "https://jihulab.com/mdxgh/mdxgh/-/raw/main/libs/duo.jar;md5;5C5116C70E15343433C8480C3B448408",
       "ext": "http://127.0.0.1:9978/file/tvbox/token.txt+4k|fhd|auto"
     },
     {
@@ -438,7 +438,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0,
-      "jar": "./libs/duo.jar;md5;5C5116C70E15343433C8480C3B448408",
+      "jar": "https://jihulab.com/mdxgh/mdxgh/-/raw/main/libs/duo.jar;md5;5C5116C70E15343433C8480C3B448408",
       "ext": "http://127.0.0.1:9978/file/tvbox/token.txt+4k|fhd|auto"
     },
     {
@@ -449,7 +449,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0,
-      "jar": "./libs/duo.jar;md5;5C5116C70E15343433C8480C3B448408",
+      "jar": "https://jihulab.com/mdxgh/mdxgh/-/raw/main/libs/duo.jar;md5;5C5116C70E15343433C8480C3B448408",
       "ext": "http://127.0.0.1:9978/file/tvbox/token.txt+4k|fhd|auto"
     },
     {
@@ -460,7 +460,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0,
-      "jar": "./libs/duo.jar;md5;5C5116C70E15343433C8480C3B448408",
+      "jar": "https://jihulab.com/mdxgh/mdxgh/-/raw/main/libs/duo.jar;md5;5C5116C70E15343433C8480C3B448408",
       "ext": "http://127.0.0.1:9978/file/tvbox/token.txt+4k|fhd|auto$$$多多$$$159357"
     },
     {
@@ -587,7 +587,7 @@
       "name": "📽┃葡萄┃短剧",
       "type": 3,
       "api": "csp_XBPQ",
-      "jar": "./libs/duo.jar;md5;5C5116C70E15343433C8480C3B448408",
+      "jar": "https://jihulab.com/mdxgh/mdxgh/-/raw/main/libs/duo.jar;md5;5C5116C70E15343433C8480C3B448408",
       "ext": {
         "数组": "class=\"stui-vodlist__box&&</li",
         "分类url": "https://www.putaojuchang.com/show/{cateId}/area/{area}/class/{class}/by/{by}/page/{catePg}/year/{year}.html",
@@ -613,7 +613,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "jar": "./libs/duo.jar;md5;5C5116C70E15343433C8480C3B448408",
+      "jar": "https://jihulab.com/mdxgh/mdxgh/-/raw/main/libs/duo.jar;md5;5C5116C70E15343433C8480C3B448408",
       "ext": {
         "分类url": "https://aoao.tv/vodshow/{cateId}--------{catePg}---.html",
         "分类": "短剧$20#电视剧$21#电影$22#动漫$23#综艺$24"
@@ -633,7 +633,7 @@
       "name": "🌸┃蓝猫┃动漫",
       "type": 3,
       "api": "csp_XBPQ",
-      "jar": "./libs/duo.jar;md5;5C5116C70E15343433C8480C3B448408",
+      "jar": "https://jihulab.com/mdxgh/mdxgh/-/raw/main/libs/duo.jar;md5;5C5116C70E15343433C8480C3B448408",
       "ext": "分类:日漫$1#国漫$2#剧场$3#美漫$4#少儿$5,分类url:https://www.lmfun.vip/vodshow/area/{area}/by/{by}/class/{class}/id/{cateId}/page/{catePg}/year/{year}.html"
     },
     {
@@ -673,7 +673,7 @@
       "searchable": 0,
       "quickSearch": 0,
       "filterable": 1,
-      "jar": "./libs/duo.jar;md5;5C5116C70E15343433C8480C3B448408",
+      "jar": "https://jihulab.com/mdxgh/mdxgh/-/raw/main/libs/duo.jar;md5;5C5116C70E15343433C8480C3B448408",
       "ext": "https://jihulab.com/mdxgh/mdxgh/-/raw/main/libs/meinv.json"
     },
     {
@@ -684,7 +684,7 @@
       "searchable": 0,
       "quickSearch": 0,
       "filterable": 1,
-      "jar": "./libs/duo.jar;md5;5C5116C70E15343433C8480C3B448408",
+      "jar": "https://jihulab.com/mdxgh/mdxgh/-/raw/main/libs/duo.jar;md5;5C5116C70E15343433C8480C3B448408",
       "ext": "https://jihulab.com/mdxgh/mdxgh/-/raw/main/libs/nvtuan.json"
     },
     {
@@ -695,7 +695,7 @@
       "searchable": 0,
       "quickSearch": 0,
       "filterable": 0,
-      "jar": "./libs/duo.jar;md5;5C5116C70E15343433C8480C3B448408",
+      "jar": "https://jihulab.com/mdxgh/mdxgh/-/raw/main/libs/duo.jar;md5;5C5116C70E15343433C8480C3B448408",
       "ext": "https://jihulab.com/mdxgh/mdxgh/-/raw/main/libs/短视频聚合.json"
     },
     {
@@ -715,7 +715,7 @@
       "searchable": 0,
       "quickSearch": 0,
       "filterable": 1,
-      "jar": "./libs/duo.jar;md5;5C5116C70E15343433C8480C3B448408",
+      "jar": "https://jihulab.com/mdxgh/mdxgh/-/raw/main/libs/duo.jar;md5;5C5116C70E15343433C8480C3B448408",
       "ext": "https://jihulab.com/mdxgh/mdxgh/-/raw/main/libs/mtv.json"
     },
     {
@@ -726,7 +726,7 @@
       "searchable": 0,
       "quickSearch": 0,
       "filterable": 1,
-      "jar": "./libs/duo.jar;md5;5C5116C70E15343433C8480C3B448408",
+      "jar": "https://jihulab.com/mdxgh/mdxgh/-/raw/main/libs/duo.jar;md5;5C5116C70E15343433C8480C3B448408",
       "ext": "https://jihulab.com/mdxgh/mdxgh/-/raw/main/libs/yinyue.json"
     },
     {
@@ -749,7 +749,7 @@
       "searchable": 0,
       "quickSearch": 0,
       "filterable": 1,
-      "jar": "./libs/duo.jar;md5;5C5116C70E15343433C8480C3B448408",
+      "jar": "https://jihulab.com/mdxgh/mdxgh/-/raw/main/libs/duo.jar;md5;5C5116C70E15343433C8480C3B448408",
       "ext": "https://jihulab.com/mdxgh/mdxgh/-/raw/main/libs/搭讪.json"
     },
     {
@@ -760,7 +760,7 @@
       "searchable": 0,
       "quickSearch": 0,
       "filterable": 1,
-      "jar": "./libs/duo.jar;md5;5C5116C70E15343433C8480C3B448408",
+      "jar": "https://jihulab.com/mdxgh/mdxgh/-/raw/main/libs/duo.jar;md5;5C5116C70E15343433C8480C3B448408",
       "ext": "https://jihulab.com/mdxgh/mdxgh/-/raw/main/libs/搭配.json"
     },
     {
@@ -771,7 +771,7 @@
       "searchable": 0,
       "quickSearch": 0,
       "filterable": 1,
-      "jar": "./libs/duo.jar;md5;5C5116C70E15343433C8480C3B448408",
+      "jar": "https://jihulab.com/mdxgh/mdxgh/-/raw/main/libs/duo.jar;md5;5C5116C70E15343433C8480C3B448408",
       "ext": "https://jihulab.com/mdxgh/mdxgh/-/raw/main/libs/youer.json"
     },
     {
@@ -782,7 +782,7 @@
       "searchable": 0,
       "quickSearch": 0,
       "filterable": 1,
-      "jar": "./libs/duo.jar;md5;5C5116C70E15343433C8480C3B448408",
+      "jar": "https://jihulab.com/mdxgh/mdxgh/-/raw/main/libs/duo.jar;md5;5C5116C70E15343433C8480C3B448408",
       "ext": "https://jihulab.com/mdxgh/mdxgh/-/raw/main/libs/xiaoxue.json"
     },
     {
@@ -793,7 +793,7 @@
       "searchable": 0,
       "quickSearch": 0,
       "filterable": 1,
-      "jar": "./libs/duo.jar;md5;5C5116C70E15343433C8480C3B448408",
+      "jar": "https://jihulab.com/mdxgh/mdxgh/-/raw/main/libs/duo.jar;md5;5C5116C70E15343433C8480C3B448408",
       "ext": "https://jihulab.com/mdxgh/mdxgh/-/raw/main/libs/chuzhong.json"
     },
     {
@@ -804,7 +804,7 @@
       "searchable": 0,
       "quickSearch": 0,
       "filterable": 1,
-      "jar": "./libs/duo.jar;md5;5C5116C70E15343433C8480C3B448408",
+      "jar": "https://jihulab.com/mdxgh/mdxgh/-/raw/main/libs/duo.jar;md5;5C5116C70E15343433C8480C3B448408",
       "ext": "https://jihulab.com/mdxgh/mdxgh/-/raw/main/libs/gaozhong.json"
     },
     {
@@ -825,7 +825,7 @@
       "searchable": 0,
       "quickSearch": 0,
       "filterable": 1,
-      "jar": "./libs/duo.jar;md5;5C5116C70E15343433C8480C3B448408",
+      "jar": "https://jihulab.com/mdxgh/mdxgh/-/raw/main/libs/duo.jar;md5;5C5116C70E15343433C8480C3B448408",
       "ext": "https://jihulab.com/mdxgh/mdxgh/-/raw/main/libs/zyy.json"
     },
     {
@@ -836,7 +836,7 @@
       "searchable": 0,
       "quickSearch": 0,
       "filterable": 1,
-      "jar": "./libs/duo.jar;md5;5C5116C70E15343433C8480C3B448408",
+      "jar": "https://jihulab.com/mdxgh/mdxgh/-/raw/main/libs/duo.jar;md5;5C5116C70E15343433C8480C3B448408",
       "ext": "https://jihulab.com/mdxgh/mdxgh/-/raw/main/libs/xiqu.json"
     },
     {
@@ -847,7 +847,7 @@
       "searchable": 0,
       "quickSearch": 0,
       "filterable": 1,
-      "jar": "./libs/duo.jar;md5;5C5116C70E15343433C8480C3B448408",
+      "jar": "https://jihulab.com/mdxgh/mdxgh/-/raw/main/libs/duo.jar;md5;5C5116C70E15343433C8480C3B448408",
       "ext": "https://jihulab.com/mdxgh/mdxgh/-/raw/main/libs/tiyu.json"
     },
     {
@@ -858,7 +858,7 @@
       "searchable": 0,
       "quickSearch": 0,
       "filterable": 1,
-      "jar": "./libs/duo.jar;md5;5C5116C70E15343433C8480C3B448408",
+      "jar": "https://jihulab.com/mdxgh/mdxgh/-/raw/main/libs/duo.jar;md5;5C5116C70E15343433C8480C3B448408",
       "ext": "https://jihulab.com/mdxgh/mdxgh/-/raw/main/libs/xiaopin.json"
     }
   ],

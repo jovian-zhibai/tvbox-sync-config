@@ -395,7 +395,7 @@
       "key": "儿童",
       "name": "📚┃儿童┃启蒙",
       "type": 3,
-      "api": "./api/drpy2.min.js",
+      "api": "https://6296.kstore.vip/api/drpy2.min.js",
       "searchable": 0,
       "quickSearch": 0,
       "changeable": 0,
@@ -403,7 +403,7 @@
         "type": "rect",
         "ratio": 1.597
       },
-      "ext": "./js/兔小贝.js"
+      "ext": "https://6296.kstore.vip/js/兔小贝.js"
     },
     {
       "key": "csp_少儿",
@@ -472,7 +472,7 @@
       "api": "csp_Push",
       "playerType": "1",
       "searchable": 0,
-      "ext": ".json/txt/ken.txt"
+      "ext": "https://6296.kstore.vip/.json/txt/ken.txt"
     }
   ],
   "parses": [

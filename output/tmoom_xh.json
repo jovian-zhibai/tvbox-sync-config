@@ -15,11 +15,11 @@
       "key": "豆瓣",
       "name": "🅱️豆瓣推荐",
       "type": 3,
-      "api": "./lib/apiv47apiv43drpy2.min.js",
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/tmoom/xh/main/lib/apiv47apiv43drpy2.min.js",
       "searchable": 0,
       "quickSearch": 0,
       "filterable": 0,
-      "ext": "./lib/douban.js"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/tmoom/xh/main/lib/douban.js"
     },
     {
       "key": "孜然影视",
@@ -30,13 +30,13 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "./lib/孜然影视.json"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/tmoom/xh/main/lib/孜然影视.json"
     },
     {
       "key": "快看影视",
       "name": "🅱️快看影视",
       "type": 3,
-      "jar": "./lib/ttkx.jar",
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/tmoom/xh/main/lib/ttkx.jar",
       "api": "csp_Kuaikan",
       "searchable": 1,
       "quickSearch": 1,
@@ -50,7 +50,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "./lib/大全影视.json"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/tmoom/xh/main/lib/大全影视.json"
     },
     {
       "key": "一起影视",
@@ -60,7 +60,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "./lib/一起影视.json"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/tmoom/xh/main/lib/一起影视.json"
     },
     {
       "key": "不卡影视",
@@ -70,7 +70,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "./lib/不卡影视.json"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/tmoom/xh/main/lib/不卡影视.json"
     },
     {
       "key": "大米影视",
@@ -80,7 +80,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "./lib/大米影视.json"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/tmoom/xh/main/lib/大米影视.json"
     },
     {
       "key": "一个影视",
@@ -90,7 +90,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "./lib/一个影视.json"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/tmoom/xh/main/lib/一个影视.json"
     },
     {
       "key": "好看影视",
@@ -100,7 +100,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "./lib/好看影视.json"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/tmoom/xh/main/lib/好看影视.json"
     },
     {
       "key": "米谷影视",
@@ -110,7 +110,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "./lib/米谷影视.json"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/tmoom/xh/main/lib/米谷影视.json"
     },
     {
       "key": "voflix影视",
@@ -121,7 +121,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "./lib/voflix影视.json"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/tmoom/xh/main/lib/voflix影视.json"
     },
     {
       "key": "三五影视",
@@ -132,7 +132,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "./lib/三五影视.json"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/tmoom/xh/main/lib/三五影视.json"
     },
     {
       "key": "csp_xBPQ_奇优影院",
@@ -143,14 +143,14 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "./lib/奇优影院.json"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/tmoom/xh/main/lib/奇优影院.json"
     },
     {
       "key": "八九影视",
       "name": "🅱️八九影视",
       "type": 1,
       "api": "https://88.180189.com/api.php/provide/vod/?ac=list",
-      "jar": "./lib/custom_spider.jar",
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/tmoom/xh/main/lib/custom_spider.jar",
       "searchable": 1,
       "quickSearch": 1,
       "categories": [
@@ -169,7 +169,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "./lib/非凡影院.json"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/tmoom/xh/main/lib/非凡影院.json"
     },
     {
       "key": "csp_xBPQ_猪猪",
@@ -179,7 +179,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "./lib/猪猪影院.json"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/tmoom/xh/main/lib/猪猪影院.json"
     },
     {
       "key": "csp_xBPQ_电影",
@@ -189,7 +189,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "./lib/电影影院.json"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/tmoom/xh/main/lib/电影影院.json"
     },
     {
       "key": "csp_xBPQ_火车",
@@ -199,7 +199,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "./lib/火车影院.json"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/tmoom/xh/main/lib/火车影院.json"
     },
     {
       "key": "csp_xBPQ_雪糕",
@@ -209,7 +209,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "./lib/雪糕影院.json"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/tmoom/xh/main/lib/雪糕影院.json"
     },
     {
       "key": "csp_xBPQ_一季",
@@ -219,7 +219,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "./lib/一季影院.json"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/tmoom/xh/main/lib/一季影院.json"
     },
     {
       "key": "csp_xBPQ_永乐",
@@ -229,7 +229,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "./lib/永乐影院.json"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/tmoom/xh/main/lib/永乐影院.json"
     },
     {
       "key": "csp_xBPQ_布卡",
@@ -239,14 +239,14 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "./lib/布卡影院.json"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/tmoom/xh/main/lib/布卡影院.json"
     },
     {
       "key": "360资源",
       "name": "🅱️360资源",
       "type": 1,
       "api": "https://360zy.com/api.php/provide/vod",
-      "jar": "./lib/custom_spider.jar",
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/tmoom/xh/main/lib/custom_spider.jar",
       "searchable": 1,
       "changeable": 1,
       "categories": [
@@ -322,7 +322,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "./lib/维斯影院.json"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/tmoom/xh/main/lib/维斯影院.json"
     },
     {
       "key": "zy_卧龙资源",
@@ -372,7 +372,7 @@
       "key": "影图",
       "name": "🅱️影图资源",
       "type": 1,
-      "jar": "./lib/custom_spider.jar",
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/tmoom/xh/main/lib/custom_spider.jar",
       "api": "https://cj.vodimg.top/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1
@@ -381,7 +381,7 @@
       "key": "csp_Kuaikan3",
       "name": "🅱️快看影视",
       "type": 3,
-      "jar": "./lib/ttkx.jar",
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/tmoom/xh/main/lib/ttkx.jar",
       "api": "csp_Kuaikan",
       "searchable": 1,
       "quickSearch": 1,
@@ -391,7 +391,7 @@
       "key": "视频库APP",
       "name": "🅱️视频影集",
       "type": 3,
-      "jar": "./lib/spider2.jar;md5;6ee323d5574fd9408bd8a4332c3431c4",
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/tmoom/xh/main/lib/spider2.jar;md5;6ee323d5574fd9408bd8a4332c3431c4",
       "api": "csp_WebVidHub",
       "searchable": 1,
       "quickSearch": 0,
@@ -406,7 +406,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "./lib/可达影视.json"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/tmoom/xh/main/lib/可达影视.json"
     },
     {
       "key": "大师兄影视8",
@@ -416,7 +416,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "./lib/大师兄影视.json"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/tmoom/xh/main/lib/大师兄影视.json"
     },
     {
       "key": "红狐影视8",
@@ -427,7 +427,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "./lib/红狐影视.json"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/tmoom/xh/main/lib/红狐影视.json"
     },
     {
       "key": " 百姓 3",
@@ -500,7 +500,7 @@
       "name": "🅱️非凡影集",
       "type": 1,
       "api": "https://api.ffzyapi.com/api.php/provide/vod/from/ffm3u8/",
-      "jar": "./lib/custom_spider.jar",
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/tmoom/xh/main/lib/custom_spider.jar",
       "searchable": 1,
       "changeable": 1,
       "categories": [
@@ -536,7 +536,7 @@
       "name": "🅱️iKun资源",
       "type": 1,
       "api": "https://ikzy1.com/api.php/provide/vod/",
-      "jar": "./lib/custom_spider.jar",
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/tmoom/xh/main/lib/custom_spider.jar",
       "searchable": 1,
       "quickSearch": 1,
       "categories": [
@@ -579,7 +579,7 @@
       "name": "🅱️暴风影音",
       "type": 1,
       "api": "https://bfzyapi.com/api.php/provide/vod/?ac=list",
-      "jar": "./lib/custom_spider.jar",
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/tmoom/xh/main/lib/custom_spider.jar",
       "playUrl": "",
       "categories": [
         "国产剧",
@@ -610,7 +610,7 @@
       "name": "🅱️量子影集",
       "type": 1,
       "api": "https://cj.lziapi.com/api.php/provide/vod/",
-      "jar": "./lib/custom_spider.jar",
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/tmoom/xh/main/lib/custom_spider.jar",
       "searchable": 1,
       "quickSearch": 1,
       "categories": [
@@ -721,7 +721,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "./lib/四八影视.json"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/tmoom/xh/main/lib/四八影视.json"
     },
     {
       "key": "河马影视",
@@ -732,14 +732,14 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "./lib/河马影视.json"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/tmoom/xh/main/lib/河马影视.json"
     },
     {
       "key": "XBPQ_星辰视觉",
       "name": "🅱️星辰视觉",
       "type": 3,
       "api": "csp_XBPQ",
-      "ext": "./lib/星辰视觉.json"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/tmoom/xh/main/lib/星辰视觉.json"
     },
     {
       "key": "csp_xBPQ_奇悠",
@@ -749,7 +749,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "./lib/奇悠影视.json"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/tmoom/xh/main/lib/奇悠影视.json"
     },
     {
       "key": "csp_xBPQ_度度",
@@ -759,7 +759,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "./lib/度度影视.json"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/tmoom/xh/main/lib/度度影视.json"
     },
     {
       "key": "csp_xBPQ_美柏",
@@ -769,7 +769,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "./lib/美柏影视.json"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/tmoom/xh/main/lib/美柏影视.json"
     },
     {
       "key": "csp_xBPQ_毒舌",
@@ -779,7 +779,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "./lib/毒舌影视.json"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/tmoom/xh/main/lib/毒舌影视.json"
     },
     {
       "key": "csp_xBPQ_微思",
@@ -789,7 +789,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "./lib/微思影视.json"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/tmoom/xh/main/lib/微思影视.json"
     },
     {
       "key": "星晨影视",
@@ -843,7 +843,7 @@
       "name": "🅱️量子影院",
       "type": 1,
       "api": "https://cj.lzcaiji.com/api.php/provide/vod",
-      "jar": "./lib/custom_spider.jar",
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/tmoom/xh/main/lib/custom_spider.jar",
       "searchable": 1,
       "quickSearch": 1,
       "categories": [
@@ -880,7 +880,7 @@
       "name": "🅱️闪电影视",
       "type": 1,
       "api": "https://sdzyapi.com/api.php/provide/vod/",
-      "jar": "./lib/custom_spider.jar",
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/tmoom/xh/main/lib/custom_spider.jar",
       "searchable": 1,
       "quickSearch": 1,
       "categories": [
@@ -934,7 +934,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "./lib/TVB.json"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/tmoom/xh/main/lib/TVB.json"
     },
     {
       "key": "csp_xml_爱坤",
@@ -1067,7 +1067,7 @@
       "name": "🅱️索尼影视",
       "type": 1,
       "api": "https://suoniapi.com/api.php/provide/vod",
-      "jar": "./lib/custom_spider.jar",
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/tmoom/xh/main/lib/custom_spider.jar",
       "searchable": 1,
       "quickSearch": 1
     },
@@ -1224,36 +1224,36 @@
       "key": "爱奇异",
       "name": "🅱️爱奇艺(官)",
       "type": 3,
-      "api": "./lib/apiv47apiv43drpy2.min.js",
-      "ext": "./lib/aiqiyi.js"
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/tmoom/xh/main/lib/apiv47apiv43drpy2.min.js",
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/tmoom/xh/main/lib/aiqiyi.js"
     },
     {
       "key": "优酷",
       "name": "🅱️优酷(官)",
       "type": 3,
-      "api": "./lib/apiv47apiv43drpy2.min.js",
-      "ext": "./lib/youku.js"
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/tmoom/xh/main/lib/apiv47apiv43drpy2.min.js",
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/tmoom/xh/main/lib/youku.js"
     },
     {
       "key": "腾讯",
       "name": "🅱️腾讯(官)",
       "type": 3,
-      "api": "./lib/apiv47apiv43drpy2.min.js",
-      "ext": "./lib/tengxun.js"
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/tmoom/xh/main/lib/apiv47apiv43drpy2.min.js",
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/tmoom/xh/main/lib/tengxun.js"
     },
     {
       "key": "芒果",
       "name": "🅱️芒果(官)",
       "type": 3,
-      "api": "./lib/apiv47apiv43drpy2.min.js",
-      "ext": "./lib/mangguo.js"
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/tmoom/xh/main/lib/apiv47apiv43drpy2.min.js",
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/tmoom/xh/main/lib/mangguo.js"
     },
     {
       "key": "搜狗",
       "name": "🅱️搜狗(官)",
       "type": 3,
-      "api": "./lib/apiv47apiv43drpy2.min.js",
-      "ext": "./lib/caigou.js"
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/tmoom/xh/main/lib/apiv47apiv43drpy2.min.js",
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/tmoom/xh/main/lib/caigou.js"
     },
     {
       "key": "cctv",
@@ -1262,17 +1262,17 @@
       "api": "csp_CCTV",
       "searchable": 0,
       "filterable": 0,
-      "ext": "./lib/央视大全.json"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/tmoom/xh/main/lib/央视大全.json"
     },
     {
       "key": "兔小贝",
       "name": "🐰儿童兔小贝",
       "type": 3,
-      "api": "./lib/apiv47apiv43drpy2.min.js",
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/tmoom/xh/main/lib/apiv47apiv43drpy2.min.js",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "./lib/tuxiaobei.js"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/tmoom/xh/main/lib/tuxiaobei.js"
     },
     {
       "key": "学习园地",
@@ -1282,7 +1282,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "./lib/Blixt.json"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/tmoom/xh/main/lib/Blixt.json"
     },
     {
       "key": "学外语",
@@ -1292,7 +1292,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "./lib/waiyu.json"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/tmoom/xh/main/lib/waiyu.json"
     },
     {
       "key": "幼儿教育",
@@ -1302,7 +1302,7 @@
       "searchable": 0,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "./lib/哔哩幼小.json"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/tmoom/xh/main/lib/哔哩幼小.json"
     },
     {
       "key": "哔哩小学",
@@ -1312,7 +1312,7 @@
       "searchable": 0,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "./lib/哔哩小学.json"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/tmoom/xh/main/lib/哔哩小学.json"
     },
     {
       "key": "哔哩初中",
@@ -1322,7 +1322,7 @@
       "searchable": 0,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "./lib/哔哩初中.json"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/tmoom/xh/main/lib/哔哩初中.json"
     },
     {
       "key": "哔哩高中",
@@ -1332,7 +1332,7 @@
       "searchable": 0,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "./lib/哔哩高中.json"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/tmoom/xh/main/lib/哔哩高中.json"
     },
     {
       "key": "相声小品",
@@ -1342,7 +1342,7 @@
       "searchable": 0,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "./lib/哔哩相声.json"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/tmoom/xh/main/lib/哔哩相声.json"
     },
     {
       "key": "戏曲杂苑",
@@ -1352,7 +1352,7 @@
       "searchable": 0,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "./lib/哔哩戏曲.json"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/tmoom/xh/main/lib/哔哩戏曲.json"
     },
     {
       "key": "哔哩哔哩",
@@ -1362,7 +1362,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "./lib/Bili.json"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/tmoom/xh/main/lib/Bili.json"
     },
     {
       "key": "相声小品",
@@ -1372,7 +1372,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "./lib/Blixs.json"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/tmoom/xh/main/lib/Blixs.json"
     },
     {
       "key": "戏 曲",
@@ -1382,37 +1382,37 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "./lib/Blixq.json"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/tmoom/xh/main/lib/Blixq.json"
     },
     {
       "key": "js_310直播",
       "name": "🥎三一直播",
       "type": 3,
-      "api": "./lib/apiv47apiv43drpy2.min.js",
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/tmoom/xh/main/lib/apiv47apiv43drpy2.min.js",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0,
-      "ext": "./lib/310.js"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/tmoom/xh/main/lib/310.js"
     },
     {
       "key": "斗鱼直播",
       "name": "🐟斗鱼直播",
       "type": 3,
-      "api": "./lib/apiv47apiv43drpy2.min.js",
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/tmoom/xh/main/lib/apiv47apiv43drpy2.min.js",
       "searchable": 0,
       "quickSearch": 0,
       "filterable": 1,
-      "ext": "./lib/douyu.js"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/tmoom/xh/main/lib/douyu.js"
     },
     {
       "key": "哔哩直播",
       "name": "🐧哔哩直播",
       "type": 3,
-      "api": "./lib/apiv47apiv43drpy2.min.js",
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/tmoom/xh/main/lib/apiv47apiv43drpy2.min.js",
       "searchable": 0,
       "quickSearch": 0,
       "filterable": 1,
-      "ext": "./lib/blzb.js"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/tmoom/xh/main/lib/blzb.js"
     },
     {
       "key": "哔哩音乐",
@@ -1422,17 +1422,17 @@
       "searchable": 0,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "./lib/哔哩音乐.json"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/tmoom/xh/main/lib/哔哩音乐.json"
     },
     {
       "key": "js_a8音乐",
       "name": "🎸A8音乐",
       "type": 3,
-      "api": "./lib/apiv47apiv43drpy2.min.js",
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/tmoom/xh/main/lib/apiv47apiv43drpy2.min.js",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "./lib/a8yy.js"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/tmoom/xh/main/lib/a8yy.js"
     }
   ],
   "parses": [
