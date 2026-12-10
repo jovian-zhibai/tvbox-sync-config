@@ -319,6 +319,47 @@ def _merge_list(fetched, field):
     return out
 
 
+def absolutize_site_assets(data: dict, source_url: str) -> dict:
+    """把 sites[].api / ext / jar 里的相对路径按**源站**还原成绝对地址。
+
+    为什么必须做：源站配置里常写 ``"jar": "./libs/jar/HCCX.jar"``，这是相对于
+    该配置所在目录的。我们把 JSON 搬到自己的 output/ 下之后，TVBox 会以
+    tvbox.souljian.cn/output/ 为基准去取 output/libs/jar/HCCX.jar —— 那是 404，
+    表现就是「站点能显示，一播放就失败」。
+
+    实测（2026-12-10）：源站 raw.liucn.cc/box/libs/jar/HCCX.jar 返回 200，
+    我们站上同路径 404；聚合后 762 个站点条目的 jar/js 引用全部是这种断链。
+
+    只处理真正指向文件的相对路径：
+    - ``csp_XBPQ``、``csp_Bili`` 这类是 TVBox 内置类名，不是路径，不能动
+    - ``./fty.jar;md5;xxx`` 要保留分号后的 md5 后缀
+    """
+    sites = data.get("sites")
+    if not isinstance(sites, list):
+        return data
+    for s in sites:
+        if not isinstance(s, dict):
+            continue
+        for field in ("api", "ext", "jar"):
+            value = s.get(field)
+            if not isinstance(value, str) or not value:
+                continue
+            path, _, suffix = value.partition(";")
+            path = path.strip()
+            if not path or path.startswith(("http://", "https://")):
+                continue
+            # 只认「像文件」的相对路径，避免把 csp_ 类名当路径拼
+            looks_like_file = path.startswith(("./", "../")) or (
+                "/" in path and path.lower().endswith((".jar", ".js", ".json", ".py", ".txt"))
+            )
+            if not looks_like_file:
+                continue
+            resolved = urllib.parse.urljoin(source_url, path)
+            if resolved.startswith(("http://", "https://")):
+                s[field] = resolved + (";" + suffix if suffix else "")
+    return data
+
+
 def merge_configs(fetched):
     """把多个单仓配置合并成一个聚合单仓：
     - 以第一个成功源为基底（保留 spider/logo/wallpaper 等）
@@ -475,6 +516,7 @@ def main() -> int:
             try:
                 data = fetch_config(url, ua=src_ua)
                 data = absolutize_spider(data, url)
+                data = absolutize_site_assets(data, url)
                 out_path = os.path.join(OUTPUT_DIR, f"{sid}.json")
                 with open(out_path, "w", encoding="utf-8") as f:
                     json.dump(normalize_config_assets(data), f, ensure_ascii=False, indent=2)
@@ -553,6 +595,19 @@ def main() -> int:
             json.dump(merged, f, ensure_ascii=False, indent=2)
         shutil.copyfile(merged_path, os.path.join(OUTPUT_DIR, "all.json"))
         print(f"聚合单仓：{merged_path}（共 {len(merged.get('sites', []))} 个站点）")
+        # 回归防护：sites 里的 ./ 相对路径会以本站为基准解析，必然 404，
+        # 表现为「站点能显示、一播放就失败」。数量不为零说明上游格式变了，
+        # absolutize_site_assets 需要跟着改。
+        leftover = [
+            s.get(f)
+            for s in (merged.get("sites") or [])
+            if isinstance(s, dict)
+            for f in ("api", "ext", "jar")
+            if isinstance(s.get(f), str) and s[f].startswith("./")
+        ]
+        if leftover:
+            print(f"[WARN] 聚合后仍有 {len(leftover)} 个 ./ 相对资产引用，会让播放失败")
+            print(f"       样例：{leftover[:3]}")
 
     # 生成更新状态文件（时间取全部抓取完成之后）
     status["updated_at"] = datetime.datetime.now(tz).strftime("%Y-%m-%d %H:%M:%S")
