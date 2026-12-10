@@ -23,6 +23,7 @@ import datetime
 import json
 import os
 import re
+import shutil
 import sys
 import time
 import urllib.parse
@@ -526,7 +527,7 @@ def main() -> int:
     # 清理已从配置里删掉的源留下的过期产物，
     # 否则那些订阅地址依然返回 200，用户会一直拿到早已下线的旧数据。
     keep_files = {f"{src.get('id', src.get('name'))}.json" for src in cfg.get("sources", [])}
-    keep_files |= {"多仓订阅.json", "单仓聚合.json", "status.json", "shield.json"}
+    keep_files |= {"多仓订阅.json", "单仓聚合.json", "multi.json", "all.json", "status.json", "shield.json"}
     for fname in os.listdir(OUTPUT_DIR):
         if not fname.endswith(".json") or fname in keep_files:
             continue
@@ -541,6 +542,8 @@ def main() -> int:
     sub_path = os.path.join(OUTPUT_DIR, "多仓订阅.json")
     with open(sub_path, "w", encoding="utf-8") as f:
         json.dump({"urls": subscriptions}, f, ensure_ascii=False, indent=2)
+    # ASCII 别名：用户手输地址时中文名要 URL 编码才能打开，短路径才是分发入口
+    shutil.copyfile(sub_path, os.path.join(OUTPUT_DIR, "multi.json"))
 
     # 生成聚合单仓文件（把所有成功源的 sites/lives/parses 合并成一个单仓）
     merged = merge_configs(fetched)
@@ -548,6 +551,7 @@ def main() -> int:
     if merged is not None:
         with open(merged_path, "w", encoding="utf-8") as f:
             json.dump(merged, f, ensure_ascii=False, indent=2)
+        shutil.copyfile(merged_path, os.path.join(OUTPUT_DIR, "all.json"))
         print(f"聚合单仓：{merged_path}（共 {len(merged.get('sites', []))} 个站点）")
 
     # 生成更新状态文件（时间取全部抓取完成之后）
