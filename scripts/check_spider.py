@@ -28,7 +28,7 @@ import requests
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUTPUT_DIR = os.path.join(ROOT, "output")
 
-SKIP = {"多仓订阅.json", "单仓聚合.json", "status.json", "shield.json"}
+SKIP = {"多仓订阅.json", "单仓聚合.json", "multi.json", "all.json", "status.json", "shield.json"}
 UA = "Mozilla/5.0"
 FAST_SECONDS = 8.0      # 超过这个时长对 TVBox 来说基本等于不可用
 TIMEOUT = 45            # 给慢站留足时间，避免把"慢"误判成"死"
