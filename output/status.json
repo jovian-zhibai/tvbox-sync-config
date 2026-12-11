@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 23:47:36",
+  "updated_at": "2026-12-11 11:59:50",
   "repo": "jovian-zhibai/tvbox-sync-config",
   "sources": [
     {
@@ -96,10 +96,10 @@
     {
       "id": "fish",
       "name": "小鱼",
-      "ok": true,
-      "used_url": "(缓存)",
-      "error": "401 Client Error:  for url: https://6800.kstore.vip/fish.json",
-      "cached": true
+      "ok": false,
+      "used_url": null,
+      "error": "已停用（健康检查连续失败）",
+      "disabled": true
     },
     {
       "id": "jigedos",
