@@ -20,7 +20,7 @@
 ## 一、源可用性状态
 
 <!-- STATUS_START -->
-> 🔄 最近更新：2026-12-11 14:53:55（北京时间） · 成功 **19/20** 个源
+> 🔄 最近更新：2026-12-12 03:25:45（北京时间） · 成功 **20/21** 个源
 
 | 配置源 | 状态 | 使用地址 |
 | --- | --- | --- |
@@ -44,6 +44,7 @@
 | mdxgh | ✅ 成功 | `https://jihulab.com/mdxgh/mdxgh/-/raw/main/md.json` |
 | 何诚茶锈 | ✅ 成功 | `https://raw.githubusercontent.com/HeChengChaXiu/tvbox/main/hccx.json` |
 | noimank | ✅ 成功 | `https://gitlab.com/noimank/tvbox/-/raw/main/tvbox1.json` |
+| 自动发现·ghproxy（单仓） | ✅ 成功 | `https://ghproxy.net/https://raw.githubusercontent.com//yydfys/yydf/main/XYQTVBox/xyq.json` |
 <!-- STATUS_END -->
 
 ## 二、仓库结构

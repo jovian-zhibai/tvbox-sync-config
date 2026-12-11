@@ -75,6 +75,10 @@
     {
       "name": "noimank",
       "url": "https://gh-proxy.org/https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/noimank.json"
+    },
+    {
+      "name": "自动发现·ghproxy（单仓）",
+      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/ghproxy_net_raw_githubusercontent_com.json"
     }
   ]
 }
