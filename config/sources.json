@@ -172,6 +172,17 @@
       "urls": [
         "https://gitlab.com/noimank/tvbox/-/raw/main/tvbox1.json"
       ]
+    },
+    {
+      "id": "ghproxy_net_raw_githubusercontent_com",
+      "name": "自动发现·ghproxy（单仓）",
+      "enabled": true,
+      "discovered": true,
+      "discovered_at": "2026-12-12 03:12:23",
+      "score": 129.0,
+      "urls": [
+        "https://ghproxy.net/https://raw.githubusercontent.com//yydfys/yydf/main/XYQTVBox/xyq.json"
+      ]
     }
   ]
 }
