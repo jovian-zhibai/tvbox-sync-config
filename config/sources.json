@@ -120,7 +120,7 @@
     {
       "id": "fish",
       "name": "小鱼",
-      "enabled": true,
+      "enabled": false,
       "urls": [
         "https://6800.kstore.vip/fish.json"
       ]
