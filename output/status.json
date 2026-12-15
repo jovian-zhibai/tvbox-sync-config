@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 14:53:04",
+  "updated_at": "2026-12-15 19:05:43",
   "repo": "jovian-zhibai/tvbox-sync-config",
   "sources": [
     {
@@ -146,8 +146,9 @@
       "id": "ghproxy_net_raw_githubusercontent_com",
       "name": "自动发现·ghproxy（单仓）",
       "ok": true,
-      "used_url": "https://ghproxy.net/https://raw.githubusercontent.com//yydfys/yydf/main/XYQTVBox/xyq.json",
-      "error": null
+      "used_url": "(缓存)",
+      "error": "HTTPSConnectionPool(host='ghproxy.net', port=443): Read timed out. (read timeout=15)",
+      "cached": true
     }
   ]
 }
