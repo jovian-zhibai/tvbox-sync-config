@@ -3,8 +3,8 @@
     "http://z.qiqiv.cn/123": {
       "url": "http://z.qiqiv.cn/123",
       "first_seen": "2026-12-04 12:01:45",
-      "consecutive_passes": 12,
-      "last_check_at": "2026-12-16 06:50:11",
+      "consecutive_passes": 13,
+      "last_check_at": "2026-12-16 22:05:45",
       "kind": "multi",
       "sites": 0,
       "lives": 0,
@@ -14,8 +14,8 @@
     "https://gh-proxy.com/https://raw.githubusercontent.com/gaotianliuyun/gao/master/XYQ.json": {
       "url": "https://gh-proxy.com/https://raw.githubusercontent.com/gaotianliuyun/gao/master/XYQ.json",
       "first_seen": "2026-12-04 12:01:45",
-      "consecutive_passes": 12,
-      "last_check_at": "2026-12-16 06:50:11",
+      "consecutive_passes": 13,
+      "last_check_at": "2026-12-16 22:05:45",
       "kind": "single",
       "sites": 49,
       "lives": 2,
@@ -25,8 +25,8 @@
     "https://gh-proxy.com/https://raw.githubusercontent.com/tmoom/xh/main/t3.json": {
       "url": "https://gh-proxy.com/https://raw.githubusercontent.com/tmoom/xh/main/t3.json",
       "first_seen": "2026-12-04 12:01:45",
-      "consecutive_passes": 12,
-      "last_check_at": "2026-12-16 06:50:11",
+      "consecutive_passes": 13,
+      "last_check_at": "2026-12-16 22:05:45",
       "kind": "multi",
       "sites": 0,
       "lives": 0,
@@ -36,19 +36,20 @@
     "https://ghproxy.net/https://raw.githubusercontent.com/Yoursmile77/TVBox/main/XC.json": {
       "url": "https://ghproxy.net/https://raw.githubusercontent.com/Yoursmile77/TVBox/main/XC.json",
       "first_seen": "2026-12-04 12:01:45",
-      "consecutive_passes": 7,
-      "last_check_at": "2026-12-16 06:50:11",
+      "consecutive_passes": 0,
+      "last_check_at": "2026-12-16 22:05:45",
       "kind": "single",
       "sites": 58,
       "lives": 1,
       "children": 0,
-      "spider": "https://ghproxy.net/https://raw.githubusercontent.com/yoursmile66/TVBox/main/Yoursmile.jar;md5;A25BD9FDFFBEB39641ED95479"
+      "spider": "https://ghproxy.net/https://raw.githubusercontent.com/yoursmile66/TVBox/main/Yoursmile.jar;md5;A25BD9FDFFBEB39641ED95479",
+      "last_error": "500 Server Error: Internal Server Error for url: https://ghproxy.net/https://raw.githubusercontent.com/Yoursmile77/TVBox/main/XC.json"
     },
     "https://www.yingm.cc/dm/dm.json": {
       "url": "https://www.yingm.cc/dm/dm.json",
       "first_seen": "2026-12-04 12:01:45",
-      "consecutive_passes": 12,
-      "last_check_at": "2026-12-16 06:50:11",
+      "consecutive_passes": 13,
+      "last_check_at": "2026-12-16 22:05:45",
       "kind": "single",
       "sites": 27,
       "lives": 0,
@@ -58,8 +59,8 @@
     "http://47.96.82.41:5188/rose/18/xgg.json": {
       "url": "http://47.96.82.41:5188/rose/18/xgg.json",
       "first_seen": "2026-12-13 01:53:52",
-      "consecutive_passes": 4,
-      "last_check_at": "2026-12-16 06:50:11",
+      "consecutive_passes": 5,
+      "last_check_at": "2026-12-16 22:05:45",
       "kind": "single",
       "sites": 24,
       "lives": 3,
@@ -69,8 +70,8 @@
     "http://550.3vcn.work/wdjyys.json": {
       "url": "http://550.3vcn.work/wdjyys.json",
       "first_seen": "2026-12-14 01:14:06",
-      "consecutive_passes": 3,
-      "last_check_at": "2026-12-16 06:50:11",
+      "consecutive_passes": 4,
+      "last_check_at": "2026-12-16 22:05:45",
       "kind": "single",
       "sites": 106,
       "lives": 1,
@@ -78,5 +79,5 @@
       "spider": "./lib/fan.txt;md5;dc29a25f7393c2c3aa9187a57f708309"
     }
   },
-  "updated_at": "2026-12-16 06:50:11"
+  "updated_at": "2026-12-16 22:05:45"
 }
