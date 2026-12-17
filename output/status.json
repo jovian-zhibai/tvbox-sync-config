@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 05:59:59",
+  "updated_at": "2026-12-17 15:55:24",
   "repo": "jovian-zhibai/tvbox-sync-config",
   "sources": [
     {
@@ -146,9 +146,8 @@
       "id": "ghproxy_net_raw_githubusercontent_com",
       "name": "自动发现·ghproxy（单仓）",
       "ok": true,
-      "used_url": "(缓存)",
-      "error": "HTTPSConnectionPool(host='ghproxy.net', port=443): Max retries exceeded with url: /https://raw.githubusercontent.com//yydfys/yydf/main/XYQTVBox/xyq.json (Caused by NewConnectionError(\"HTTPSConnection(host='ghproxy.net', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
-      "cached": true
+      "used_url": "https://ghproxy.net/https://raw.githubusercontent.com//yydfys/yydf/main/XYQTVBox/xyq.json",
+      "error": null
     }
   ]
 }
