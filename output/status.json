@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 18:18:48",
+  "updated_at": "2026-12-18 02:45:56",
   "repo": "jovian-zhibai/tvbox-sync-config",
   "sources": [
     {
@@ -111,9 +111,8 @@
       "id": "jundie_yosakoi",
       "name": "jundie",
       "ok": true,
-      "used_url": "(缓存)",
-      "error": "HTTPConnectionPool(host='home.jundie.top', port=81): Max retries exceeded with url: /TVBox/yosakoi.json (Caused by ConnectTimeoutError(<HTTPConnection(host='home.jundie.top', port=81) at 0x7ccafa4cc510>, 'Connection to home.jundie.top timed out. (connect timeout=15)'))",
-      "cached": true
+      "used_url": "http://home.jundie.top:81/TVBox/yosakoi.json",
+      "error": null
     },
     {
       "id": "tvbox443",
