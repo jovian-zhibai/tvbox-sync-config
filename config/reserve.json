@@ -2,17 +2,6 @@
   "description": "候补源清单：实测或曾经可用、但当前未进入正式 20 个源列表的配置。想换回某个源时，把它整项复制到 config/sources.json 并保证总数不超过 20。",
   "items": [
     {
-      "id": "fantaiying",
-      "name": "饭太硬",
-      "urls": [
-        "http://www.饭太硬.net/tv",
-        "http://www.饭太硬.cc/tv",
-        "http://www.饭太硬.xyz/tv"
-      ],
-      "note": "品牌源，当前全部地址失效，恢复后可换回",
-      "brand": true
-    },
-    {
       "id": "ouge",
       "name": "讴歌",
       "urls": [
@@ -21,15 +10,6 @@
       ],
       "note": "品牌源，当前 403/证书错误",
       "brand": true
-    },
-    {
-      "id": "jundie_yosakoi",
-      "name": "jundie yosakoi",
-      "urls": [
-        "http://home.jundie.top:81/TVBox/yosakoi.json"
-      ],
-      "note": "实测可用 49 站",
-      "brand": false
     },
     {
       "id": "dxawi",
@@ -50,33 +30,6 @@
       "brand": false
     },
     {
-      "id": "hccx",
-      "name": "何诚茶锈",
-      "urls": [
-        "https://raw.githubusercontent.com/HeChengChaXiu/tvbox/main/hccx.json"
-      ],
-      "note": "实测可用 68 站",
-      "brand": false
-    },
-    {
-      "id": "noimank",
-      "name": "noimank",
-      "urls": [
-        "https://gitlab.com/noimank/tvbox/-/raw/main/tvbox1.json"
-      ],
-      "note": "实测可用 64 站",
-      "brand": false
-    },
-    {
-      "id": "mdxgh",
-      "name": "mdxgh",
-      "urls": [
-        "https://jihulab.com/mdxgh/mdxgh/-/raw/main/md.json"
-      ],
-      "note": "实测可用 67 站",
-      "brand": false
-    },
-    {
       "id": "xhztv_dc",
       "name": "小盒子多仓 DC",
       "urls": [
@@ -84,15 +37,6 @@
         "http://xhztv.top/DC.txt"
       ],
       "note": "实测可用 18 个子源",
-      "brand": false
-    },
-    {
-      "id": "jigedos",
-      "name": "jigedos 1024",
-      "urls": [
-        "https://raw.githubusercontent.com/jigedos/1024/master/jsm.json"
-      ],
-      "note": "实测可用 46 站",
       "brand": false
     },
     {

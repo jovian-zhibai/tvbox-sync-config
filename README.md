@@ -236,7 +236,7 @@ REPO=jovian-zhibai/tvbox-sync-config python scripts/update.py
 **为什么只有 20 个源？**
 源不是越多越好。每多一个源就多一份失效风险和一次请求开销，而 TVBox 里真正被使用的通常只有前几个。20 个已经覆盖 1631 个站点。
 
-被淘汰的源会写进 `config/reserve.json`（当前为空，20 个源都在线）。想换回某个源时，把它整项复制到 `config/sources.json` 即可。
+被淘汰的源会写进 `config/reserve.json`（当前 13 条候补，见该文件）。想换回某个源时，把它整项复制到 `config/sources.json` 即可。
 
 **想加自己的源？**
 在 `config/sources.json` 里加一项即可，但注意总数上限是 20 —— 超出时 `discover.py` 只会淘汰机器人自己加的源，你手写的不会被删。

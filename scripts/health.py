@@ -194,6 +194,18 @@ def main():
             entry["disabled_at"] = now
             changed.append(f"⛔ 下线 {src.get('name', sid)}（连续失败 {entry['consecutive_failures']} 次）")
         elif not was_enabled and entry["consecutive_successes"] >= RECOVER_THRESHOLD:
+            # 名额满时不能直接恢复：2026-12-14 就是这样冒出了 21 个源（fish 恢复时没看上上限）。
+            # 规则同 discover：只让机器人自己加的源（discovered）让位，人工精选/品牌源不动。
+            auto = [s for s in sources
+                    if s is not src and s.get("discovered") and s.get("enabled", True)]
+            enabled_now = sum(1 for s in sources if s.get("enabled", True))
+            if max_sources and enabled_now >= max_sources:
+                if not auto:
+                    changed.append(f"… {src.get('name', sid)} 已连续成功，但源数已满且无自动源可让位，暂不恢复")
+                    continue
+                weakest = min(auto, key=lambda s: s.get("score", 0))
+                weakest["enabled"] = False
+                changed.append(f"⏸ 让位 {weakest.get('name', weakest.get('id'))}（给恢复的源腾名额）")
             src["enabled"] = True
             entry.pop("disabled_at", None)
             changed.append(f"✅ 恢复 {src.get('name', sid)}（连续成功 {entry['consecutive_successes']} 次）")
