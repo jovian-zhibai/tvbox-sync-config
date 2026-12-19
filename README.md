@@ -20,7 +20,7 @@
 ## 一、源可用性状态
 
 <!-- STATUS_START -->
-> 🔄 最近更新：2026-12-19 02:31:12（北京时间） · 成功 **20/20** 个源
+> 🔄 最近更新：2026-12-19 15:12:45（北京时间） · 成功 **20/20** 个源
 
 | 配置源 | 状态 | 使用地址 |
 | --- | --- | --- |
@@ -34,7 +34,7 @@
 | 高天流云 | ✅ 成功 | `https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json` |
 | 拾光多仓 | ✅ 成功 | `http://xmbjm.fh4u.org/dc.txt` |
 | 挺好多仓 | ✅ 成功 | `http://ztha.top/TVBox/GYCK.json` |
-| 小盒子多仓 | ✅ 成功 | `https://jihulab.com/z-blog/xh2/-/raw/main/t3.json` |
+| 小盒子多仓 | 📦 缓存 | 上次成功配置（本次更新未抓到，沿用缓存） |
 | ttkx | ✅ 成功 | `https://raw.githubusercontent.com/tmoom/ttkx/main/t.json` |
 | tmoom xh | ✅ 成功 | `https://raw.githubusercontent.com/tmoom/xh/main/t.json` |
 | 小鱼 | ✅ 成功 | `https://6800.kstore.vip/fish.json` |
