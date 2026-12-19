@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 15:12:45",
+  "updated_at": "2026-12-20 01:58:59",
   "repo": "jovian-zhibai/tvbox-sync-config",
   "sources": [
     {
@@ -76,9 +76,8 @@
       "id": "xh2_t3",
       "name": "小盒子多仓",
       "ok": true,
-      "used_url": "(缓存)",
-      "error": "429 Client Error: Too Many Requests for url: https://jihulab.com/z-blog/xh2/-/raw/main/t3.json",
-      "cached": true
+      "used_url": "https://jihulab.com/z-blog/xh2/-/raw/main/t3.json",
+      "error": null
     },
     {
       "id": "ttkx",

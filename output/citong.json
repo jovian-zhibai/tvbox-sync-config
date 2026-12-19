@@ -12,11 +12,19 @@
   ],
   "sites": [
     {
+      "key": "巨量资源",
+      "name": "巨量资源┃刺桐",
+      "type": 1,
+      "api": "https://api.juliang.live/api/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
       "key": "豆豆",
       "name": "公众号:刺桐娱乐┃QQ群:808589793",
       "type": 3,
       "api": "csp_DouDou",
-      "jar": "http://diy.cttv.vip/ys/jar/duo.jar;md5;5C5116C70E15343433C8480C3B448408",
+      "jar": "https://www.cttv.vip/ys/jar/duo.jar",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
