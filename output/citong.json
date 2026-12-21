@@ -1544,16 +1544,6 @@
       "quickSearch": 1
     },
     {
-      "key": "csp_Music",
-      "name": "MUSIC音乐┃刺桐",
-      "type": 3,
-      "api": "csp_Music",
-      "quickSearch": 0,
-      "searchable": 0,
-      "jar": "https://img2.gelonghui.com/library/26c48-e3487e20-44ba-4e37-8953-f4fbba99daed.png;md5;26c4814b6abd097a203e598030051ff2",
-      "ext": ""
-    },
-    {
       "key": "Aid",
       "name": "急救知识┃刺桐",
       "type": 3,
@@ -1567,33 +1557,175 @@
       }
     },
     {
-      "key": "戏曲",
-      "name": "戏曲大全┃刺桐",
+      "key": "戏 曲",
+      "name": "🎈国粹戏曲",
       "type": 3,
       "api": "csp_Bili",
       "searchable": 1,
       "quickSearch": 1,
+      "jar": "https://raw.giteeusercontent.com/cttv8/ctyl/raw/master/ys/jar/xqyy.jar",
       "filterable": 1,
-      "jar": "http://www.cttv.vip/ys/jar/bhxq.jar",
-      "ext": "http://www.cttv.vip/ys/jar/Blixq.json"
-    },
-    {
-      "key": "19",
-      "name": "👖戏曲2",
-      "type": 3,
-      "api": "https://iduo.us.ci/gt/leevi0709/one/main/js/drpy2.min.js",
-      "ext": "https://www.cttv.vip/ys/jar/戏曲大全.js"
+      "ext": "https://raw.giteeusercontent.com/cttv8/ctyl/raw/master/ys/jar/Blixq.json"
     },
     {
       "key": "相声小品",
-      "name": "有声专辑┃刺桐",
+      "name": "🏮相声小品",
       "type": 3,
       "api": "csp_Bili",
       "searchable": 1,
       "quickSearch": 1,
+      "jar": "https://raw.giteeusercontent.com/cttv8/ctyl/raw/master/ys/jar/xqyy.jar",
       "filterable": 1,
-      "jar": "http://www.cttv.vip/ys/jar/bhxq.jar",
-      "ext": "http://www.cttv.vip/ys/jar/Blixs.json"
+      "ext": "https://raw.giteeusercontent.com/cttv8/ctyl/raw/master/ys/jar/Blixs.json"
+    },
+    {
+      "key": "潮 汕",
+      "name": "🥨潮汕",
+      "type": 3,
+      "api": "csp_Bili",
+      "searchable": 1,
+      "quickSearch": 1,
+      "jar": "https://raw.giteeusercontent.com/cttv8/ctyl/raw/master/ys/jar/xqyy.jar",
+      "filterable": 1,
+      "ext": "https://raw.giteeusercontent.com/cttv8/ctyl/raw/master/ys/jar/Bli潮汕.json"
+    },
+    {
+      "key": "演唱会",
+      "name": "🎸演唱会",
+      "type": 3,
+      "api": "csp_Bili",
+      "searchable": 1,
+      "quickSearch": 1,
+      "jar": "https://raw.giteeusercontent.com/cttv8/ctyl/raw/master/ys/jar/xqyy.jar",
+      "filterable": 1,
+      "ext": "https://raw.giteeusercontent.com/cttv8/ctyl/raw/master/ys/jar/演唱会.json"
+    },
+    {
+      "key": "MTV",
+      "name": "🎧明星┃MV",
+      "type": 3,
+      "api": "csp_Bili",
+      "style": {
+        "type": "rect",
+        "ratio": 1.597
+      },
+      "searchable": 0,
+      "quickSearch": 0,
+      "jar": "https://raw.giteeusercontent.com/cttv8/ctyl/raw/master/ys/jar/xqyy.jar",
+      "changeable": 0,
+      "ext": "https://raw.giteeusercontent.com/cttv8/ctyl/raw/master/ys/jar/MTV.json"
+    },
+    {
+      "key": "酷奇",
+      "name": "🎤酷奇┃MV",
+      "type": 3,
+      "api": "https://raw.giteeusercontent.com/cttv8/ctyl/raw/master/ys/jar/drpy2.min.js",
+      "jar": "https://raw.giteeusercontent.com/cttv8/ctyl/raw/master/ys/jar/xqyy.jar",
+      "ext": "https://raw.giteeusercontent.com/cttv8/ctyl/raw/master/ys/jar/酷奇MV.js",
+      "style": {
+        "type": "rect",
+        "ratio": 1.597
+      },
+      "searchable": 0,
+      "quickSearch": 0,
+      "changeable": 0
+    },
+    {
+      "key": "js_a8音乐",
+      "name": "🎸A8音乐",
+      "type": 3,
+      "api": "https://raw.giteeusercontent.com/cttv8/ctyl/raw/master/ys/jar/drpy2.min.js",
+      "jar": "https://raw.giteeusercontent.com/cttv8/ctyl/raw/master/ys/jar/xqyy.jar",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://raw.giteeusercontent.com/cttv8/ctyl/raw/master/ys/jar/a8yy.js"
+    },
+    {
+      "key": "csp_Bili短剧",
+      "name": "🅱️哔哩短剧",
+      "type": 3,
+      "api": "csp_Bili",
+      "searchable": 0,
+      "quickSearch": 0,
+      "jar": "https://raw.giteeusercontent.com/cttv8/ctyl/raw/master/ys/jar/xqyy.jar",
+      "filterable": 1,
+      "ext": "https://raw.giteeusercontent.com/cttv8/ctyl/raw/master/ys/jar/Bili短剧.json"
+    },
+    {
+      "key": "影视解说",
+      "name": "🎬影视解说",
+      "type": 3,
+      "api": "csp_Bili",
+      "searchable": 1,
+      "quickSearch": 1,
+      "jar": "https://raw.giteeusercontent.com/cttv8/ctyl/raw/master/ys/jar/xqyy.jar",
+      "filterable": 1,
+      "ext": "https://raw.giteeusercontent.com/cttv8/ctyl/raw/master/ys/jar/影视解说.json"
+    },
+    {
+      "key": "88js",
+      "name": "⚽ 88┃看球",
+      "type": 3,
+      "jar": "https://raw.giteeusercontent.com/cttv8/ctyl/raw/master/ys/jar/xqyy.jar",
+      "api": "https://raw.giteeusercontent.com/cttv8/ctyl/raw/master/ys/jar/drpy2.min.js",
+      "ext": "https://raw.giteeusercontent.com/cttv8/ctyl/raw/master/ys/jar/88看球.js",
+      "playerType": 1,
+      "style": {
+        "type": "list"
+      },
+      "searchable": 0,
+      "quickSearch": 0,
+      "changeable": 0
+    },
+    {
+      "key": "Jrsjs",
+      "name": "⚽ Jrs┃球迷",
+      "type": 3,
+      "jar": "https://raw.giteeusercontent.com/cttv8/ctyl/raw/master/ys/jar/xqyy.jar",
+      "api": "https://raw.giteeusercontent.com/cttv8/ctyl/raw/master/ys/jar/drpy2.min.js",
+      "ext": "https://raw.giteeusercontent.com/cttv8/ctyl/raw/master/ys/jar/jrk.js",
+      "playerType": 1,
+      "style": {
+        "type": "list"
+      },
+      "searchable": 0,
+      "quickSearch": 0,
+      "changeable": 0
+    },
+    {
+      "key": "js_310直播",
+      "name": "🥎┃三一┃直播",
+      "type": 3,
+      "api": "https://www.cttv.vip/ys/json/api/drpy2.min.js",
+      "searchable": 1,
+      "playerType": 1,
+      "quickSearch": 1,
+      "jar": "https://raw.giteeusercontent.com/cttv8/ctyl/raw/master/ys/jar/xqyy.jar",
+      "filterable": 0,
+      "ext": "https://raw.giteeusercontent.com/cttv8/ctyl/raw/master/ys/jar/310.js"
+    },
+    {
+      "key": "虎牙直播",
+      "name": "🐯虎牙直播",
+      "type": 3,
+      "api": "https://raw.giteeusercontent.com/cttv8/ctyl/raw/master/ys/jar/drpy2.min.js",
+      "searchable": 0,
+      "quickSearch": 0,
+      "jar": "https://raw.giteeusercontent.com/cttv8/ctyl/raw/master/ys/jar/xqyy.jar",
+      "filterable": 1,
+      "ext": "https://raw.giteeusercontent.com/cttv8/ctyl/raw/master/ys/jar/huyazhibo.js"
+    },
+    {
+      "key": "斗鱼直播",
+      "name": "🐟斗鱼直播",
+      "type": 3,
+      "api": "https://raw.giteeusercontent.com/cttv8/ctyl/raw/master/ys/jar/drpy2.min.js",
+      "searchable": 0,
+      "quickSearch": 0,
+      "jar": "https://raw.giteeusercontent.com/cttv8/ctyl/raw/master/ys/jar/xqyy.jar",
+      "filterable": 1,
+      "ext": "https://raw.giteeusercontent.com/cttv8/ctyl/raw/master/ys/jar/douyu.js"
     }
   ],
   "parses": [
