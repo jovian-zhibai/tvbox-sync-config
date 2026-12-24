@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 03:44:30",
+  "updated_at": "2026-12-25 04:56:26",
   "repo": "jovian-zhibai/tvbox-sync-config",
   "sources": [
     {
@@ -110,10 +110,10 @@
     {
       "id": "jundie_yosakoi",
       "name": "jundie",
-      "ok": true,
-      "used_url": "(缓存)",
-      "error": "500 Server Error: Internal Server Error for url: http://home.jundie.top:81/TVBox/yosakoi.json",
-      "cached": true
+      "ok": false,
+      "used_url": null,
+      "error": "已停用（健康检查连续失败）",
+      "disabled": true
     },
     {
       "id": "tvbox443",

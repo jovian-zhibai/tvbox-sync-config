@@ -20,7 +20,7 @@
 ## 一、源可用性状态
 
 <!-- STATUS_START -->
-> 🔄 最近更新：2026-12-25 03:44:30（北京时间） · 成功 **20/20** 个源
+> 🔄 最近更新：2026-12-25 04:56:26（北京时间） · 成功 **19/20** 个源
 
 | 配置源 | 状态 | 使用地址 |
 | --- | --- | --- |
@@ -39,7 +39,7 @@
 | tmoom xh | ✅ 成功 | `https://raw.githubusercontent.com/tmoom/xh/main/t.json` |
 | 小鱼 | ✅ 成功 | `https://6800.kstore.vip/fish.json` |
 | jigedos | ✅ 成功 | `https://raw.githubusercontent.com/jigedos/1024/master/jsm.json` |
-| jundie | 📦 缓存 | 上次成功配置（本次更新未抓到，沿用缓存） |
+| jundie | ⏸️ 已停用 | 连续失败已下线，等待恢复后自动上线 |
 | 极简单仓 | ✅ 成功 | `https://jihulab.com/tvbox4431737/tvbox/-/raw/main/tv.json` |
 | mdxgh | ✅ 成功 | `https://jihulab.com/mdxgh/mdxgh/-/raw/main/md.json` |
 | 何诚茶锈 | ✅ 成功 | `https://raw.githubusercontent.com/HeChengChaXiu/tvbox/main/hccx.json` |
