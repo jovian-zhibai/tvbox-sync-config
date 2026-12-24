@@ -136,7 +136,7 @@
     {
       "id": "jundie_yosakoi",
       "name": "jundie",
-      "enabled": true,
+      "enabled": false,
       "urls": [
         "http://home.jundie.top:81/TVBox/yosakoi.json"
       ]
