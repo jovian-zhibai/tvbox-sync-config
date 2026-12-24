@@ -3,8 +3,8 @@
     "http://z.qiqiv.cn/123": {
       "url": "http://z.qiqiv.cn/123",
       "first_seen": "2026-12-04 12:01:45",
-      "consecutive_passes": 20,
-      "last_check_at": "2026-12-23 17:43:39",
+      "consecutive_passes": 21,
+      "last_check_at": "2026-12-24 17:58:34",
       "kind": "multi",
       "sites": 0,
       "lives": 0,
@@ -14,8 +14,8 @@
     "https://gh-proxy.com/https://raw.githubusercontent.com/gaotianliuyun/gao/master/XYQ.json": {
       "url": "https://gh-proxy.com/https://raw.githubusercontent.com/gaotianliuyun/gao/master/XYQ.json",
       "first_seen": "2026-12-04 12:01:45",
-      "consecutive_passes": 20,
-      "last_check_at": "2026-12-23 17:43:39",
+      "consecutive_passes": 21,
+      "last_check_at": "2026-12-24 17:58:34",
       "kind": "single",
       "sites": 49,
       "lives": 2,
@@ -25,8 +25,8 @@
     "https://gh-proxy.com/https://raw.githubusercontent.com/tmoom/xh/main/t3.json": {
       "url": "https://gh-proxy.com/https://raw.githubusercontent.com/tmoom/xh/main/t3.json",
       "first_seen": "2026-12-04 12:01:45",
-      "consecutive_passes": 20,
-      "last_check_at": "2026-12-23 17:43:39",
+      "consecutive_passes": 21,
+      "last_check_at": "2026-12-24 17:58:34",
       "kind": "multi",
       "sites": 0,
       "lives": 0,
@@ -36,8 +36,8 @@
     "https://ghproxy.net/https://raw.githubusercontent.com/Yoursmile77/TVBox/main/XC.json": {
       "url": "https://ghproxy.net/https://raw.githubusercontent.com/Yoursmile77/TVBox/main/XC.json",
       "first_seen": "2026-12-04 12:01:45",
-      "consecutive_passes": 1,
-      "last_check_at": "2026-12-23 17:43:39",
+      "consecutive_passes": 2,
+      "last_check_at": "2026-12-24 17:58:34",
       "kind": "single",
       "sites": 58,
       "lives": 1,
@@ -47,8 +47,8 @@
     "https://www.yingm.cc/dm/dm.json": {
       "url": "https://www.yingm.cc/dm/dm.json",
       "first_seen": "2026-12-04 12:01:45",
-      "consecutive_passes": 20,
-      "last_check_at": "2026-12-23 17:43:39",
+      "consecutive_passes": 21,
+      "last_check_at": "2026-12-24 17:58:34",
       "kind": "single",
       "sites": 27,
       "lives": 0,
@@ -58,8 +58,8 @@
     "http://47.96.82.41:5188/rose/18/xgg.json": {
       "url": "http://47.96.82.41:5188/rose/18/xgg.json",
       "first_seen": "2026-12-13 01:53:52",
-      "consecutive_passes": 12,
-      "last_check_at": "2026-12-23 17:43:39",
+      "consecutive_passes": 13,
+      "last_check_at": "2026-12-24 17:58:34",
       "kind": "single",
       "sites": 24,
       "lives": 3,
@@ -69,8 +69,8 @@
     "http://550.3vcn.work/wdjyys.json": {
       "url": "http://550.3vcn.work/wdjyys.json",
       "first_seen": "2026-12-14 01:14:06",
-      "consecutive_passes": 11,
-      "last_check_at": "2026-12-23 17:43:39",
+      "consecutive_passes": 12,
+      "last_check_at": "2026-12-24 17:58:34",
       "kind": "single",
       "sites": 106,
       "lives": 1,
@@ -80,8 +80,8 @@
     "https://ghproxy.com/https://raw.githubusercontent.com/XiaoYiChaHang/tvbox/main/ysj.json": {
       "url": "https://ghproxy.com/https://raw.githubusercontent.com/XiaoYiChaHang/tvbox/main/ysj.json",
       "first_seen": "2026-12-18 17:18:29",
-      "consecutive_passes": 6,
-      "last_check_at": "2026-12-23 17:43:39",
+      "consecutive_passes": 7,
+      "last_check_at": "2026-12-24 17:58:34",
       "kind": "single",
       "sites": 46,
       "lives": 1,
@@ -91,8 +91,8 @@
     "https://ghproxy.com/https://raw.githubusercontent.com/xianyuyimu/TVBOX-/main/TVBox/%E4%B8%80%E6%9C%A8%E8%87%AA%E7%94%A8.json": {
       "url": "https://ghproxy.com/https://raw.githubusercontent.com/xianyuyimu/TVBOX-/main/TVBox/%E4%B8%80%E6%9C%A8%E8%87%AA%E7%94%A8.json",
       "first_seen": "2026-12-18 17:18:29",
-      "consecutive_passes": 6,
-      "last_check_at": "2026-12-23 17:43:39",
+      "consecutive_passes": 7,
+      "last_check_at": "2026-12-24 17:58:34",
       "kind": "single",
       "sites": 69,
       "lives": 1,
@@ -102,8 +102,8 @@
     "https://ghproxy.com/https://raw.githubusercontent.com/yyfxz/yyrh/main/fxz.json": {
       "url": "https://ghproxy.com/https://raw.githubusercontent.com/yyfxz/yyrh/main/fxz.json",
       "first_seen": "2026-12-18 17:18:29",
-      "consecutive_passes": 6,
-      "last_check_at": "2026-12-23 17:43:39",
+      "consecutive_passes": 7,
+      "last_check_at": "2026-12-24 17:58:34",
       "kind": "multi",
       "sites": 0,
       "lives": 0,
@@ -113,8 +113,8 @@
     "https://ghproxy.net/https://raw.githubusercontent.com//yydfys/yydf/main/XYQTVBox/xyq.json": {
       "url": "https://ghproxy.net/https://raw.githubusercontent.com//yydfys/yydf/main/XYQTVBox/xyq.json",
       "first_seen": "2026-12-19 16:59:08",
-      "consecutive_passes": 1,
-      "last_check_at": "2026-12-23 17:43:39",
+      "consecutive_passes": 2,
+      "last_check_at": "2026-12-24 17:58:34",
       "kind": "single",
       "sites": 126,
       "lives": 2,
@@ -122,5 +122,5 @@
       "spider": "./custom_spider.jar"
     }
   },
-  "updated_at": "2026-12-23 17:43:39"
+  "updated_at": "2026-12-24 17:58:34"
 }
