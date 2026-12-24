@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 03:45:29",
+  "updated_at": "2026-12-24 16:01:10",
   "repo": "jovian-zhibai/tvbox-sync-config",
   "sources": [
     {
@@ -111,8 +111,9 @@
       "id": "jundie_yosakoi",
       "name": "jundie",
       "ok": true,
-      "used_url": "http://home.jundie.top:81/TVBox/yosakoi.json",
-      "error": null
+      "used_url": "(缓存)",
+      "error": "500 Server Error: Internal Server Error for url: http://home.jundie.top:81/TVBox/yosakoi.json",
+      "cached": true
     },
     {
       "id": "tvbox443",
