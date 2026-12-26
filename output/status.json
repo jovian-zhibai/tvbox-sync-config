@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 15:57:45",
+  "updated_at": "2026-12-27 02:32:12",
   "repo": "jovian-zhibai/tvbox-sync-config",
   "sources": [
     {
@@ -110,10 +110,9 @@
     {
       "id": "jundie_yosakoi",
       "name": "jundie",
-      "ok": false,
-      "used_url": null,
-      "error": "已停用（健康检查连续失败）",
-      "disabled": true
+      "ok": true,
+      "used_url": "http://home.jundie.top:81/TVBox/yosakoi.json",
+      "error": null
     },
     {
       "id": "tvbox443",
@@ -146,9 +145,10 @@
     {
       "id": "ghproxy_net_raw_githubusercontent_com",
       "name": "自动发现·ghproxy（单仓）",
-      "ok": true,
-      "used_url": "https://ghproxy.net/https://raw.githubusercontent.com//yydfys/yydf/main/XYQTVBox/xyq.json",
-      "error": null
+      "ok": false,
+      "used_url": null,
+      "error": "已停用（健康检查连续失败）",
+      "disabled": true
     }
   ]
 }
