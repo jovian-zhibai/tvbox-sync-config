@@ -136,7 +136,7 @@
     {
       "id": "jundie_yosakoi",
       "name": "jundie",
-      "enabled": false,
+      "enabled": true,
       "urls": [
         "http://home.jundie.top:81/TVBox/yosakoi.json"
       ]
@@ -176,7 +176,7 @@
     {
       "id": "ghproxy_net_raw_githubusercontent_com",
       "name": "自动发现·ghproxy（单仓）",
-      "enabled": true,
+      "enabled": false,
       "discovered": true,
       "discovered_at": "2026-12-25 18:02:16",
       "score": 129.0,
