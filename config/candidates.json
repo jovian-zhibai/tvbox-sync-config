@@ -3,8 +3,8 @@
     "https://gh-proxy.com/https://raw.githubusercontent.com/gaotianliuyun/gao/master/XYQ.json": {
       "url": "https://gh-proxy.com/https://raw.githubusercontent.com/gaotianliuyun/gao/master/XYQ.json",
       "first_seen": "2026-12-04 12:01:45",
-      "consecutive_passes": 22,
-      "last_check_at": "2026-12-25 18:02:16",
+      "consecutive_passes": 23,
+      "last_check_at": "2026-12-26 17:36:13",
       "kind": "single",
       "sites": 49,
       "lives": 2,
@@ -14,8 +14,8 @@
     "https://ghproxy.net/https://raw.githubusercontent.com/Yoursmile77/TVBox/main/XC.json": {
       "url": "https://ghproxy.net/https://raw.githubusercontent.com/Yoursmile77/TVBox/main/XC.json",
       "first_seen": "2026-12-04 12:01:45",
-      "consecutive_passes": 3,
-      "last_check_at": "2026-12-25 18:02:16",
+      "consecutive_passes": 4,
+      "last_check_at": "2026-12-26 17:36:13",
       "kind": "single",
       "sites": 58,
       "lives": 1,
@@ -25,8 +25,8 @@
     "https://www.yingm.cc/dm/dm.json": {
       "url": "https://www.yingm.cc/dm/dm.json",
       "first_seen": "2026-12-04 12:01:45",
-      "consecutive_passes": 22,
-      "last_check_at": "2026-12-25 18:02:16",
+      "consecutive_passes": 23,
+      "last_check_at": "2026-12-26 17:36:13",
       "kind": "single",
       "sites": 27,
       "lives": 0,
@@ -36,38 +36,37 @@
     "http://550.3vcn.work/wdjyys.json": {
       "url": "http://550.3vcn.work/wdjyys.json",
       "first_seen": "2026-12-14 01:14:06",
-      "consecutive_passes": 0,
-      "last_check_at": "2026-12-25 18:02:16",
+      "consecutive_passes": 1,
+      "last_check_at": "2026-12-26 17:36:13",
       "kind": "single",
       "sites": 106,
       "lives": 1,
       "children": 0,
-      "spider": "./lib/fan.txt;md5;dc29a25f7393c2c3aa9187a57f708309",
-      "last_error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+      "spider": "./lib/fan.txt;md5;dc29a25f7393c2c3aa9187a57f708309"
     },
     "https://ghproxy.com/https://raw.githubusercontent.com/XiaoYiChaHang/tvbox/main/ysj.json": {
       "url": "https://ghproxy.com/https://raw.githubusercontent.com/XiaoYiChaHang/tvbox/main/ysj.json",
       "first_seen": "2026-12-18 17:18:29",
-      "consecutive_passes": 0,
-      "last_check_at": "2026-12-25 18:02:16",
+      "consecutive_passes": 1,
+      "last_check_at": "2026-12-26 17:36:13",
       "kind": "single",
       "sites": 46,
       "lives": 1,
       "children": 0,
-      "spider": "./JAR/XiaoYiChaHang.jar",
-      "last_error": "503 Server Error: SERVICE UNAVAILABLE for url: https://ghproxy.io/https://raw.githubusercontent.com/XiaoYiChaHang/tvbox/main/ysj.json"
+      "spider": "./JAR/XiaoYiChaHang.jar"
     },
     "https://ghproxy.com/https://raw.githubusercontent.com/yyfxz/yyrh/main/fxz.json": {
       "url": "https://ghproxy.com/https://raw.githubusercontent.com/yyfxz/yyrh/main/fxz.json",
       "first_seen": "2026-12-18 17:18:29",
-      "consecutive_passes": 8,
-      "last_check_at": "2026-12-25 18:02:16",
+      "consecutive_passes": 0,
+      "last_check_at": "2026-12-26 17:36:13",
       "kind": "multi",
       "sites": 0,
       "lives": 0,
       "children": 12,
-      "spider": null
+      "spider": null,
+      "last_error": "503 Server Error: SERVICE UNAVAILABLE for url: https://ghproxy.io/https://raw.githubusercontent.com/yyfxz/yyrh/main/fxz.json"
     }
   },
-  "updated_at": "2026-12-25 18:02:16"
+  "updated_at": "2026-12-26 17:36:13"
 }
