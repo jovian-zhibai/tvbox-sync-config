@@ -1601,7 +1601,7 @@
   fetch(base + 'output/status.json', { cache: 'no-cache' })
     .then(function (r) { return r.ok ? r.json() : Promise.reject(r.status); })
     .then(function (d) {
-      var ss = d.sources || [];
+      var ss = (d.sources || []).filter(function (s) { return !s.disabled; });
       var alive = ss.filter(function (s) { return s.ok; }).length;
 
       document.getElementById('stamp').textContent = '检测于 ' + (d.updated_at || '—');
