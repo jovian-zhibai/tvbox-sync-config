@@ -610,9 +610,12 @@ def main() -> int:
             print(f"       样例：{leftover[:3]}")
 
     # 生成更新状态文件（时间取全部抓取完成之后）
+    # 停用/让位的源留给 README 与健康检查，站点状态里不展示，避免把备用源显示成离线。
     status["updated_at"] = datetime.datetime.now(tz).strftime("%Y-%m-%d %H:%M:%S")
+    public_status = dict(status)
+    public_status["sources"] = [s for s in status["sources"] if not s.get("disabled")]
     with open(os.path.join(OUTPUT_DIR, "status.json"), "w", encoding="utf-8") as f:
-        json.dump(status, f, ensure_ascii=False, indent=2)
+        json.dump(public_status, f, ensure_ascii=False, indent=2)
 
     # 生成 shields 徽章并更新 README 状态表
     total = len(cfg.get("sources", []))
