@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02 16:40:10",
+  "updated_at": "2027-01-03 03:11:42",
   "repo": "jovian-zhibai/tvbox-sync-config",
   "sources": [
     {
@@ -125,8 +125,9 @@
       "id": "mdxgh",
       "name": "mdxgh",
       "ok": true,
-      "used_url": "https://jihulab.com/mdxgh/mdxgh/-/raw/main/md.json",
-      "error": null
+      "used_url": "(缓存)",
+      "error": "429 Client Error: Too Many Requests for url: https://jihulab.com/mdxgh/mdxgh/-/raw/main/md.json",
+      "cached": true
     },
     {
       "id": "hccx",

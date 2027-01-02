@@ -20,7 +20,7 @@
 ## 一、源可用性状态
 
 <!-- STATUS_START -->
-> 🔄 最近更新：2027-01-02 16:40:10（北京时间） · 成功 **20/21** 个源
+> 🔄 最近更新：2027-01-03 03:11:42（北京时间） · 成功 **20/21** 个源
 
 | 配置源 | 状态 | 使用地址 |
 | --- | --- | --- |
@@ -41,7 +41,7 @@
 | jigedos | ✅ 成功 | `https://raw.githubusercontent.com/jigedos/1024/master/jsm.json` |
 | jundie | ✅ 成功 | `http://home.jundie.top:81/TVBox/yosakoi.json` |
 | 极简单仓 | ✅ 成功 | `https://jihulab.com/tvbox4431737/tvbox/-/raw/main/tv.json` |
-| mdxgh | ✅ 成功 | `https://jihulab.com/mdxgh/mdxgh/-/raw/main/md.json` |
+| mdxgh | 📦 缓存 | 上次成功配置（本次更新未抓到，沿用缓存） |
 | 何诚茶锈 | ✅ 成功 | `https://raw.githubusercontent.com/HeChengChaXiu/tvbox/main/hccx.json` |
 | noimank | ✅ 成功 | `https://gitlab.com/noimank/tvbox/-/raw/main/tvbox1.json` |
 | 自动发现·ghproxy（单仓） | ⏸️ 已停用 | 连续失败已下线，等待恢复后自动上线 |
